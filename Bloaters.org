@@ -1,3 +1,4 @@
 =pubic static void main
 identacao=
-pagina para os code smells do tipo bloater 
+
+- pagina para os code smells do tipo bloater 
