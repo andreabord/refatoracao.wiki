@@ -3,8 +3,8 @@ identacao=
 
 - pagina para os code smells do tipo bloater 
 
-~~~java
+```java
 public class Main {
   int x = 5;
 }
-~~~
+```
