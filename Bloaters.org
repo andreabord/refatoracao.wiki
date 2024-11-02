@@ -1,1 +1,4 @@
-pagina para os code smells do tipo bloater 
+=public static void main
+identacao=
+
+- pagina para os code smells do tipo bloater 
