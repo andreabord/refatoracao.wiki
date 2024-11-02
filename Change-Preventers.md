@@ -1,0 +1,1 @@
+Página dos code smells do tipo change preventers 
