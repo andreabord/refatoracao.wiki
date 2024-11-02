@@ -1,0 +1,1 @@
+pagina para os code smells do tipo bloater 
