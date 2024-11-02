@@ -2,4 +2,3 @@
 identacao=
 
 - pagina para os code smells do tipo bloater 
-<b>teste</b>
