@@ -37,7 +37,7 @@ public class CPF {
     private final String valor;
 
     public CPF(String valor) {
-        valor = valor.replaceAll("\\D", ""); // Remove qualquer caractere não numérico
+        valor = valor.replaceAll("\\D", ""); 
         if (!isValidCPF(valor)) {
             throw new IllegalArgumentException("CPF inválido");
         }
@@ -45,42 +45,16 @@ public class CPF {
     }
 
     private boolean isValidCPF(String cpf) {
-        if (cpf == null || cpf.length() != 11 || cpf.matches("(\\d)\\1{10}")) {
-            return false; // Verifica CPFs como "11111111111"
+        if (cpf == null || cpf.length() != 11 || cpf.matches("(\\d)\\1{10}")) 
+              //... demais validacoes     {
+            return false; 
         }
-
-        int[] pesos1 = {10, 9, 8, 7, 6, 5, 4, 3, 2};
-        int[] pesos2 = {11, 10, 9, 8, 7, 6, 5, 4, 3, 2};
-
-        int primeiroDigito = calcularDigito(cpf.substring(0, 9), pesos1);
-        int segundoDigito = calcularDigito(cpf.substring(0, 9) + primeiroDigito, pesos2);
-
-        return cpf.equals(cpf.substring(0, 9) + primeiroDigito + segundoDigito);
-    }
-
-    private int calcularDigito(String base, int[] pesos) {
-        int soma = 0;
-        for (int i = 0; i < base.length(); i++) {
-            soma += Character.getNumericValue(base.charAt(i)) * pesos[i];
-        }
-        int resto = soma % 11;
-        return (resto < 2) ? 0 : 11 - resto;
-    }
 
     @Override
     public String toString() {
         return valor;
     }
 
-    public static void main(String[] args) {
-        try {
-            CPF cpf = new CPF("12345678909"); // Insira um CPF de teste
-            System.out.println("CPF válido: " + cpf);
-        } catch (IllegalArgumentException e) {
-            System.out.println(e.getMessage());
-        }
-    }
-}
 ```
 
 
