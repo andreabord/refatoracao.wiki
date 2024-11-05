@@ -1,0 +1,23 @@
+O long parameter list ocorre quando um método recebe muitos parâmetros, deixando o código extenso e desorganizado.
+
+´´´Exemplo:
+Lista<produto> filtrarProduto(
+    String = nomeFiltro,
+    int = numeroLinhas,
+    int = produtosPorPagina,
+    int = incluirForaDeEstoque
+)
+´´´
+
+O problema pode ser solucionado criando um objeto de parâmetros:
+´´´Lista<produto> filtrarProduto(
+   filtrarProdutoParametros parametros
+)
+record filtrarProdutoParametros(
+    String = nomeFiltro,
+    int = numeroLinhas,
+    int = produtosPorPagina,
+    int = incluirForaDeEstoque
+)
+´´´
+Essa solução faz com que não seja necessário alterar os parâmetros diretamente nos métodos, que podem compartilhar dos mesmos parâmetros, além de deixar o código mais compreensível e sucinto.
