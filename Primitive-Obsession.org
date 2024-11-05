@@ -10,7 +10,7 @@ Ocorre quando usa-se tipos primitivos para representação de entidades que deve
 
 O código que possui este tipo de code smell acaba tendo verificações e validações repetidas em vários lugares (código repetido). Isso pode levar a um código mais propenso a erros, de difícil manutenção e com baixa legibilidade.
 
-*Exemplo: *
+*Exemplo:*
 
 No trecho abaixo, é utilizado um tipo primitivo String para armazenar e realizar validações desse atributo.
 
