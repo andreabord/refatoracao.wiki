@@ -22,6 +22,7 @@ public class Cliente {
     public Cliente(String nome, String cpf) {
         if (cpf.length() != 11 || !cpf.matches("\\d+")) { 
             throw new IllegalArgumentException("CPF inválido");
+            //... demais validacoes
         }
         this.nome = nome;
         this.cpf = cpf;
