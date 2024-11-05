@@ -1,5 +1,5 @@
 
-- pagina para os code smells do tipo bloater 
+[[https://github.com/andreabord/refatoracao/wiki/Primitive-Obsession][Primitive Obsession]]
 
 ```java
 public class Main {
