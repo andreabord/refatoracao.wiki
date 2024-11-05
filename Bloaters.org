@@ -3,6 +3,7 @@
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Parameter-List][Long Parameter List]]
 
+[[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Method][Long Method - Mateus]]
 
 ```java
 public class Main {
