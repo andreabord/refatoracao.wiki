@@ -46,7 +46,8 @@ public class CPF {
 
     private boolean isValidCPF(String cpf) {
         if (cpf == null || cpf.length() != 11 || cpf.matches("(\\d)\\1{10}")) 
-              //... demais validacoes     {
+              //... demais validacoes     
+        {
             return false; 
         }
 
