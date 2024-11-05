@@ -1,14 +1,14 @@
-**O que é?** 
-* Trata-se de um problema de codificação que se refere ao uso de tipos de estruturas de dados primitivas (como int, String, entre outros) para representar conceitos mais complexos ou abstratos de determinado domínio. 
+O que é?
+Trata-se de um problema de codificação que se refere ao uso de tipos de estruturas de dados primitivas (como int, String, entre outros) para representar conceitos mais complexos ou abstratos de determinado domínio. 
 
-** Como ocorre?** 
-* Ocorre quando usa-se tipos primitivos para representação de entidades que deveriam ser objetos complexos, como números de telefone, endereços ou identificadores, em vez de criar classes dedicadas.
+Como ocorre?
+Ocorre quando usa-se tipos primitivos para representação de entidades que deveriam ser objetos complexos, como números de telefone, endereços ou identificadores, em vez de criar classes dedicadas.
 
-** Qual é o problema?** 
-* O código que possui este tipo de code smell acaba tendo verificações e validações repetidas em vários lugares (código repetido). Isso pode levar a um código mais propenso a erros, de difícil manutenção e com baixa legibilidade.
+Qual é o problema?
+O código que possui este tipo de code smell acaba tendo verificações e validações repetidas em vários lugares (código repetido). Isso pode levar a um código mais propenso a erros, de difícil manutenção e com baixa legibilidade.
 
-** Exemplo:** 
-* No trecho abaixo, é utilizado um tipo primitivo String para armazenar e realizar validações desse atributo.
+Exemplo: 
+No trecho abaixo, é utilizado um tipo primitivo String para armazenar e realizar validações desse atributo.
 
 ```java
 public class Cliente {
@@ -23,7 +23,7 @@ public class Cliente {
         this.cpf = cpf;
     }
 ```
-* Quando em uma solução otimizada deveria-se realizar o encapsulamento e distribuir as responsabilidades de validação, conforme o exemplo a seguir:
+Quando em uma solução otimizada deveria-se realizar o encapsulamento e distribuir as responsabilidades de validação, conforme o exemplo a seguir:
 
 ```java
 public class CPF {
