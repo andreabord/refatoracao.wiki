@@ -38,13 +38,13 @@ public class CPF {
 
     public CPF(String valor) {
         valor = valor.replaceAll("\\D", ""); 
-        if (!isValidCPF(valor)) {
+        if (!validaCPF(valor)) {
             throw new IllegalArgumentException("CPF inválido");
         }
         this.valor = valor;
     }
 
-    private boolean isValidCPF(String cpf) {
+    private boolean validaCPF(String cpf) {
         if (cpf == null || cpf.length() != 11 || cpf.matches("(\\d)\\1{10}")) 
               //... demais validacoes     
         {
