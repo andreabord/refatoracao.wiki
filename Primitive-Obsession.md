@@ -27,7 +27,9 @@ public class Cliente {
         this.cpf = cpf;
     }
 ```
-Quando em uma solução otimizada deveria-se realizar o encapsulamento e distribuir as responsabilidades de validação, conforme o exemplo a seguir:
+## Como resolver?
+
+Uma solução otimizada deveria realizar o encapsulamento e distribuir as responsabilidades de validação centralizadas. O produto final é um código mais limpo e legível, além de ele poderá ser estendido por outras classes sem que haja necessidade de reescrita em diversos arquivos caso necessite de alteração, conforme o exemplo a seguir:
 
 ```java
 public class CPF {
