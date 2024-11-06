@@ -5,7 +5,7 @@
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Method][Long Method - Mateus]]
 
-[[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Method][Long Method - Data Clumps]]
+[[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Data-Clumps][Long Method - Data Clumps]]
 
 
 
