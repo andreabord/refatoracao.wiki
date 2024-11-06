@@ -5,6 +5,8 @@
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Method][Long Method - Mateus]]
 
+[[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Methodteste][Long Method - Mateus teste]]
+
 ```java
 public class Main {
   int x = 5;
