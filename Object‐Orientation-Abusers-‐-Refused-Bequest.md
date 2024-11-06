@@ -40,7 +40,7 @@ Perceba que a classe animal tem as funções Comer e Dormir, pássaro herda a cl
 
 ```java
 public class Penguin extends Animal{
-   Public void nadar(){
+   public void nadar(){
        System.out.println(Nadando...);
    }
 }
@@ -78,7 +78,7 @@ Agora temos a classe empregado que Herda de Paycheck:
 ```java
 public class Empregado extends Pagamento{
     private String Nome;
-    Private String Cargo;
+    private String Cargo;
     //Diversos outros atributos relevantes ao empregado
 
     public Empregado(double taxaHora, double horasTrabalhadas){
