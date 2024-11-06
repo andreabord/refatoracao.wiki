@@ -16,6 +16,7 @@ Public Double CalculatePriceAfterDiscount(int quantity, int itemPrice){
         return orderValue;
     }       
 }
+```
 Neste código temos a variável temporária“orderValue”, que guarda o valor total de uma transação, dentro de um método que verifica se o valor da transação é passível de desconto ou não
 
 Neste caso é desejável utilizar o padrão Replace Temporary With Query;
@@ -29,7 +30,7 @@ public Double CalculatePriceAfterDiscount(int quantity, int itemPrice){
         return getOrderValue(quantity, itemPrice);
     }       
 }
-
+```
 
 
 
