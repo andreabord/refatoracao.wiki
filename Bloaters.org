@@ -5,6 +5,9 @@
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Method][Long Method - Mateus]]
 
+[[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Method][Long Method - Data Clumps]]
+
+
 
 ```java
 public class Main {
