@@ -53,8 +53,61 @@ No segundo exemplo, veja o seguinte trecho de código que representa um contrach
 
 ```java
 public class Pagamento{
-   private Double taxaHora;
+   private double taxaHora;
    private double horasTrabalhadas;
-   private double horaExtra;
+   private double taxaHoraExtra;
+
+   public Pagamento(double taxaHora, double horasTrabalhadas, double taxaHorasExtra){
+      this.taxaHora = taxaHora;
+      this.horasTrabalhadas = horasTrabalhadas;
+      this.taxaHorasExtra = 1.5 * taxaHora;
+   }
+
+   public double calculaPagamento(){
+       return this.taxaHora * horasTrabalhadas;  
+   }
+
+   public double getTaxaHoraExtra(){
+       return this.taxaHoraExtra;
+   }
 }
 ```
+
+Agora temos a classe empregado que Herda de Paycheck:
+
+```java
+public class Empregado extends Pagamento{
+    private String Nome;
+    Private String Cargo;
+    //Diversos outros atributos relevantes ao empregado
+
+    public Empregado(double taxaHora, double horasTrabalhadas){
+        super(double taxaHora, double horasTrabalhadas);
+    }
+
+    // Gets e Sets...
+}
+```
+É fácil obter o valor do pagamento do funcionário chamando o método “CalculatePay()”  no objeto “Employee”porém, essa lógia não é ideal, pois temos um relacionamento “É-um” entre pagamento e empregado, o quê, semanticamente é incorreto pois um funcionário não é um contra-cheque ou um tipo de contra-cheque e, ao herdar Paycheck, detalhes de como o pagamento é calculado (taxa horária, horas trabalhadas e hora extra) se tornam públicos para a classe empregado, o que pode não ser desejável. 
+
+Nesse caso utilizar o padrão “Substituir a herança por delegação” faz sentido.
+
+```java
+public class Empregado{
+    private String Nome;
+    private String Cargo;
+    private Pagamento pagamento.
+    //Diversos outros atributos relevantes ao empregado
+
+    public Empregado(Pagamento pagamento){
+        this.pagamento = pagamento;
+    }
+
+    public class Pagamento(){
+        return pagamento.CalculaPagamento();
+    }
+    // Gets e Sets...
+}
+```
+Perceba que agora a herança deixa de existir e delegamos a função para um objeto do tipo paycheck que é usado dentro da classe funcionário
+
