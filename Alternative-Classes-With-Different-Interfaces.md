@@ -1,5 +1,5 @@
 ## O que é?
-O code smell conhecido como "Alternative Classes with Different Interfaces" é um problema de codificação que se refere a implementação de métodos ou propriedades semelhantes ou idênticas em duas ou mais classes alternativas. 
+O code smell conhecido como **Alternative Classes with Different Interfaces** é um problema de codificação que se refere a implementação de métodos ou propriedades semelhantes ou idênticas em duas ou mais classes alternativas. 
 
 ## Como ocorre?
 
