@@ -7,30 +7,32 @@ Nesse tipo de code smell, Uma classe herdeira de uma superclasse, que implementa
 ## Solução
 Podemos tratar esse problemas de duas formas. 
 
+### Priemeira Forma
+
 Na primeira forma; se a herança for apropriada, extraia todos os campos e métodos necessários à subclasse da classe pai e coloque-os em uma nova superclasse e defina ambas as classes para herdarem dela 
 
 Veja o seguinte trecho de código:
 ```java
 public class Animal{
-   public void Eat(){
-       System.out.println(Eating...);
+   public void Comer(){
+       System.out.println(Comer...);
    }
 
-   public void Sleep(){
-       System.out.println(Sleeping...);
+   public void Dormir(){
+       System.out.println(Dormindo...);
    }
 }
 
 public class Bird extends Animal{
-   Public void Fly(){
-       System.out.println(Flying...);
+   Public void Voar(){
+       System.out.println(Voando...);
    }
 }
 
 
 public class Penguin extends Bird{
-   Public void swim(){
-       System.out.println(swimming...);
+   Public void nadar(){
+       System.out.println(Nadando...);
    }
 }
 ```
@@ -38,12 +40,13 @@ Perceba que a classe animal tem as funções Comer e Dormir, pássaro herda a cl
 
 ```java
 public class Penguin extends Animal{
-   Public void swim(){
-       System.out.println(swimming...);
+   Public void nadar(){
+       System.out.println(Nadando...);
    }
 }
 ```
+Agora, pinguim herda todas a características de animal e não de pássaro, assim o método voar não será mais um “Dead code” dentro da classe pinguim
 
-```java
+### Segunda Forma
 
-```
+No segundo exemplo, imagine o seguinte trecho de código que representa um contracheque, ou seja, um documento que detalha o pagamento de um funcionário por um determinado período
