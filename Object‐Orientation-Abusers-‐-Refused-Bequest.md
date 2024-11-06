@@ -12,16 +12,16 @@ Na primeira forma; se a herança for apropriada, extraia todos os campos e méto
 Veja o seguinte trecho de código:
 ```java
 public class Animal{
-   Public void Eat(){
+   public void Eat(){
        System.out.println(Eating...);
    }
 
-   Public void Sleep(){
+   public void Sleep(){
        System.out.println(Sleeping...);
    }
 }
 
-Public Class Bird extends Animal{
+public class Bird extends Animal{
    Public void Fly(){
        System.out.println(Flying...);
    }
