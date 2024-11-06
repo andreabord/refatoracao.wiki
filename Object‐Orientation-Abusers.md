@@ -1,6 +1,6 @@
 Página dos code smells do tipo [Object-Orientation Abusers]
 
-[Alternative Classes with Different Interfaces - Maiara e Natalia] (https://github.com/andreabord/refatoracao/wiki/Object%E2%80%90Orientation-Abusers-%E2%80%90-Alternative-Classes-With-Different-Interfaces)
+[Alternative Classes with Different Interfaces](https://github.com/andreabord/refatoracao/wiki/Object%E2%80%90Orientation-Abusers-%E2%80%90-Alternative-Classes-With-Different-Interfaces)
 
 [Switch Statements - Iuri e Vitor](https://github.com/andreabord/refatoracao/wiki/Object%E2%80%90Orientation-Abusers-%E2%80%90-Switch-Statements)
 
