@@ -27,7 +27,7 @@ class Pinguim(Ave):
 # Como resolver?
 O método voar() foi removido da subclasse Pinguim e a herança foi substituída por um objeto ComportamentoNado, que encapsula a funcionalidade de nadar.
 A classe Pinguim agora delega a responsabilidade de nadar ao objeto ComportamentoNado e não herda mais métodos indesejados.
-A solução a seguir é baseada na "Replace Subclass with Delegate" presente no livro de Martin Fowler.
+A solução a seguir é baseada na "Replace Subclass with Delegate" presente no livro Refactoring de Martin Fowler.
 ```python
 class AveQueVoa:
     def __init__(self, nome):
