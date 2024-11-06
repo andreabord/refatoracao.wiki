@@ -1,0 +1,3 @@
+Página dos codes smells do tipo Dispensable
+
+[[https://github.com/andreabord/refatoracao/wiki/Dispensables:-Lazy-Class][Lazy Class]]

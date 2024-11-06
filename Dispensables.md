@@ -1,1 +1,0 @@
-Página dos codes smells do tipo Dispensable
