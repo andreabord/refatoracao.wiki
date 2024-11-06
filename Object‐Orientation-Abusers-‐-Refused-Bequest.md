@@ -53,7 +53,7 @@ No segundo exemplo, veja o seguinte trecho de código que representa um contrach
 
 ```java
 public class Pagamento{
-   private double taxaHora;
+   private Double taxaHora;
    private double horasTrabalhadas;
    private double horaExtra;
 }
