@@ -11,19 +11,22 @@ Quando há herança inadequada, o design do código se torna confuso e difícil 
 
 ```python
 class Funcionario:
-def _init__(self, salario):
-self.salario = salario
-def calcula_salario(self):
-print(f"Calculando salário: {self.salario}")
-def aplica_bonus(self):
-print("Aplicando bônus para funcionário")
-def relatorio_desempenho (self):
-print("Relatório de desempenho do funcionário")
+ def _init__(self, salario):
+  self.salario = salario
+ def calcula_salario(self):
+  print(f"Calculando salário: {self.salario}")
+ def aplica_bonus(self):
+  print("Aplicando bônus para funcionário")
+ def relatorio_desempenho (self):
+  print("Relatório de desempenho do funcionário")
 class Estagiario:
-def
-_init_(self, salario):
-self.funcionario = Funcionario(salario)
-def calcula_salario(self):
-self.funcionario.calcula_salario()
+ def __init__(self, salario):
+  self.funcionario = Funcionario(salario)
+ def calcula_salario(self):
+  self.funcionario.calcula_salario()
+
+# Exemplo de uso
+estagiario = Estagiario(1500.0)
+estagiario.calcula_salario()
 
 ```
