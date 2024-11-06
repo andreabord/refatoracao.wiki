@@ -11,7 +11,7 @@ Na primeira forma; se a herança for apropriada, extraia todos os campos e méto
 
 Veja o seguinte trecho de código:
 ```java
-Public Class Animal{
+public Class Animal{
    Public void Eat(){
        System.out.println(Eating...);
    }
@@ -26,4 +26,9 @@ Public Class Bird extends Animal{
        System.out.println(Flying...);
    }
 }
+```
+Perceba que a classe animal tem as funções Comer e Dormir, pássaro herda a classe animal, o que não está errado, pois pássaros comem e dormem, e a classe implementa uma nova funcionalidade que é voar. A classe pinguim herda a classe pássaro, porém pinguins não voam, então por mais que pinguim seja um pássaro há uma inconsistência no código. Nessa situação podemos fazer o seguinte:
+
+```java
+
 ```
