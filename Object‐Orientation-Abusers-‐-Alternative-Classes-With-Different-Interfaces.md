@@ -3,7 +3,7 @@ O code smell conhecido como **Alternative Classes with Different Interfaces** é
 
 ## Como ocorre?
 
-Ocorre quando duas ou mais classes possuem métodos e propriedades semelhantes ou idẽnticas, mas com nomes diferentes.
+Ocorre quando duas ou mais classes possuem métodos e propriedades semelhantes ou idênticas, mas com nomes diferentes.
 
 
 ## Qual é o problema?
@@ -11,22 +11,19 @@ O problema resulta em duplicação de código e também dificulta o entendimento
 
 ## Exemplo:
 
-Os trechos de código abaixo representam duas classes que implementam propriedades e métodos que realizam funções idênticas, porém com nomes diferentes: Carro e Caminhão. Ambas as classes possuem métodos e propriedades com nomes diferentes, porém que desempenham as mesmas funções. Tais métodos e propriedades são:
+Os trechos de código abaixo representam duas classes (Carro e Caminhão) que implementam propriedades similares e métodos que realizam funções idênticas, porém com nomes diferentes. Tais métodos e propriedades são:
 
 * Métodos em comum:
-> * “_**ligarMotor()**_” e “**_ligar()_**” - ambos responsáveis por ligar o motor do carro. 
-> * “**_desligarMotor()_**” e “_**desligar()**_” - ambos responsáveis por desligar o motor do carro.
+> * “_**ligarMotor()**_” e “**_ligar()_**” - ambos responsáveis por ligar o motor do veículo. 
+> * “**_desligarMotor()_**” e “_**desligar()**_” - ambos responsáveis por desligar o motor do veículo.
 > * “_**mover()**_” e “_**dirigir()**_” - ambos responsáveis por mover o veículo em questão. 
 > * “**_abastecerTanque()_**” e “**_abastecer()_**” - ambos responsáveis por abastecer o tanque. 
 
 * Propriedades em comum:
-> *  “**_consumoDeCombustivel_**” e “**_consumoPorKm_**”- consumo de combustível por km do veículo.
-> *  “_**capacidadeDoTanque**_” e “_**tamanhoDoTanque**_” - capacidade do tanque de combustível do veículo.
-> *  “**_nivelDeCombustivelAtual_**” e “_**nivelDeCombustivel**_” - nível atual de combustível do veículo.
+> *  “**_consumoDeCombustivel_**” e “**_consumoPorKm_**”- armazena o consumo de combustível por km do veículo.
+> *  “_**capacidadeDoTanque**_” e “_**tamanhoDoTanque**_” - armazena a capacidade do tanque de combustível do veículo.
+> *  “**_nivelDeCombustivelAtual_**” e “_**nivelDeCombustivel**_” - armazena o nível atual de combustível do veículo.
 > *  “_**motorLigado**_” - armazena valores booleanos. 
-
-
-
 
 ```typescript
 
@@ -184,10 +181,9 @@ class Carro {
 
 ```
 ## Como resolver?
-A estratégia de refatoração que pode ser utilizada para resolver o problema é a [Extract Superclass](https://refactoring.guru/extract-superclass), que refere-se a criação de uma classe abstrata, a qual atua como uma superclasse ao implementar as propriedades e os métodos comuns entre as classes subjacentes.
+A estratégia de refatoração que pode ser utilizada para resolver o problema é a [Extract Superclass](https://refactoring.guru/extract-superclass), que refere-se a criação de uma classe abstrata, a qual atua como uma superclasse ao implementar as propriedades e os métodos comuns entre classes subjacentes.
 
-Os exemplos de código abaixo demonstram a resolução do problema através da criação de uma classe abstrata denominada Veículo. 
-Tanto a classe Carro quanto a classe Caminhão estendem a superclasse Veículo, herdando os métodos e propriedades em comuns e, com isso, eliminando a duplicação de código e tornando as classes mais limpas e coesas ao implementarem apenas suas funcionalidades específicas. 
+Os exemplos de código abaixo demonstram a resolução do problema através da criação de uma classe abstrata denominada Veículo. Tanto a classe **Carro** quanto a classe **Caminhão** estendem a superclasse **Veículo**, herdando os métodos e propriedades em comuns.
 
 
 ```typescript
@@ -319,7 +315,8 @@ export class Carro extends Veiculo {
   }
 }
 
-
 ```
+
+Assim, além de eliminar a duplicação de código, essa estratégia de refatoração torna as classes mais limpas e coesas, possibilitando que elas agrupem apenas as funcionalidades específicas associadas ao seu contexto.
 
 
