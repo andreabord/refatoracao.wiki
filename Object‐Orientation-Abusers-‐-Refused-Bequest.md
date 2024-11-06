@@ -26,8 +26,23 @@ public class Bird extends Animal{
        System.out.println(Flying...);
    }
 }
+
+
+public class Penguin extends Bird{
+   Public void swim(){
+       System.out.println(swimming...);
+   }
+}
 ```
 Perceba que a classe animal tem as funções Comer e Dormir, pássaro herda a classe animal, o que não está errado, pois pássaros comem e dormem, e a classe implementa uma nova funcionalidade que é voar. A classe pinguim herda a classe pássaro, porém pinguins não voam, então por mais que pinguim seja um pássaro há uma inconsistência no código. Nessa situação podemos fazer o seguinte:
+
+```java
+public class Penguin extends Animal{
+   Public void swim(){
+       System.out.println(swimming...);
+   }
+}
+```
 
 ```java
 
