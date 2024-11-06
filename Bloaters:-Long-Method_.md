@@ -31,6 +31,25 @@ public Double CalculatePriceAfterDiscount(int quantity, int itemPrice){
     }       
 }
 ```
+Nesse novo código temos um método apenas para obter o valor da ordem de compra, aplicando o encapsulamento.
 
+Alternativamente podemos utilizar o padrão Replace Method with Method Object, A ideia é extrair a lógica de um método muito longo para um objeto separado, tornando o código mais modular e legível. 
 
+Veja a seguinte classe e seu método, criado para fazer um cálculo de imposto de renda
+```java
+Public Class pessoa {
+    private Double salarioBruto;
+    private Double dependentes;
 
+    public Double calcularImpostoDeRenda() {
+        Double baseCalculo = salarioBruto - (dependentes * 189.59);
+        Double aliquota = 0.275;
+        Double deducao = 8613.64;
+        Double imposto = (baseCalculo * aliquota) - deducao;
+        if (imposto < 0 ) {
+            imposto = 0;
+        }
+        return imposto;
+    }
+}
+```
