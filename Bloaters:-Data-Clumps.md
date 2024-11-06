@@ -45,6 +45,6 @@ registrar_usuario(usuario)
 exibir_usuario(usuario)
 ```
 
-* Resumo: 
+* Explicação da Solução Refatorada - Encapsulamento de Dados
 
-Em resumo os Data Clumps são variáveis que se repetem sem necessidade durante o código, como mostrado no exemplo. Essas variáveis podem ser combinadas e formar um objeto, como feito no segundo exemplo 
+Na versão refatorada, a classe Usuario armazena todos os dados do usuário, eliminando a necessidade de passar várias variáveis para cada função. Agora, as funções registrar_usuario e exibir_usuario aceitam um único objeto usuario, que contém todas as informações. Isso simplifica o código e reduz a chance de inconsistências ou erros de dados.
