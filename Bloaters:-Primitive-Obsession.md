@@ -30,7 +30,7 @@ public class Cliente {
 ```
 ## Como resolver?
 
-Uma solução otimizada deveria realizar o encapsulamento e distribuir as responsabilidades de validação centralizadas. O produto final é um código mais limpo e legível, além de ele poderá ser estendido por outras classes sem que haja necessidade de reescrita em diversos arquivos caso necessite de alteração, conforme o exemplo a seguir:
+Uma solução otimizada deveria realizar o encapsulamento e distribuir as responsabilidades de validação centralizadas. O produto final é um código mais limpo e legível, além de ele poderá ser estendido por outras classes sem que haja necessidade de reescrita em diversos arquivos caso necessite de alteração. O exemplo a seguir emprega uma das soluções listadas no livro Refactoring de Martin Fowler, denominda "Replace Data Value with Object".
 
 ```java
 public class CPF {
