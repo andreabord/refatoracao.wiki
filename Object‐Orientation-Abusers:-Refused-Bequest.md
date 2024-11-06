@@ -1,5 +1,5 @@
 # O que é?
-Refused Bequest é um problema que ocorre quando uma subclasse herda uma superclasse, mas não utiliza (ou evita) muitos dos métodos ou propriedades herdadas. Isso cria uma estrutura de herança inadequada, onde a subclasse não é realmente uma "especialização" da superclasse
+Refused Bequest é um problema que ocorre quando uma subclasse herda uma superclasse, mas não utiliza (ou evita) muitos dos métodos ou propriedades herdadas. Isso cria uma estrutura de herança inadequada, onde a subclasse não é realmente uma "especialização" da superclasse.
 # Como ocorre?
 Esse problema ocorre quando a subclasse herda métodos que não são necessários para suas funções. Isso indica que a relação entre essas classes não deveria ser de herança, pois a subclasse evita usar o que herdou.
 
