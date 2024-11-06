@@ -11,7 +11,7 @@ Na primeira forma; se a herança for apropriada, extraia todos os campos e méto
 
 Veja o seguinte trecho de código:
 ```java
-public Class Animal{
+public class Animal{
    Public void Eat(){
        System.out.println(Eating...);
    }
