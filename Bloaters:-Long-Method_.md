@@ -1,5 +1,10 @@
 # Long Method: O quê é?
-O tipo Long Method é um trecho de código que possui métodos que desempenham mais de uma função, ou códigos que utilizam variáveis temporárias nos métodos, normalmente possuem muitas linhas de código, dificultando a manutenção, flexibilidade e legibilidade.
+O tipo Long Method é um trecho de código que possui métodos que desempenham mais de uma função, são códigos que por fazerem muitas coisas são muito extensos, dificultando a manutenção, flexibilidade e legibilidade.
+
+
+# Como / Quando Ocorre?
+Quando utilizamos muitas operações fora do escopo do objetivo da assinatura de uma função, isto é, um código que faz várias e diferentes operações, também ocorre quando o método utiliza uma ou mais variáveis locais (temporárias). 
+
 
 # Como Resolver?
 Podemos resolver apenas dividindo aquele método em sub métodos, em que, cada um terá uma função específica que antes eram desempenhadas por aquele método.  Utilizando o padrão Replace Temporary With Query (Substituir uma Variável Temporária por um Método) e Replace Method with Method Object (Substituir métodos por por “objetos”).
