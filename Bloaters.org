@@ -7,7 +7,7 @@
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Data-Clumps][Data Clumps]]
 
-[https://github.com/andreabord/refatoracao/wiki/Object‐Orientation Abusers:-Temporary Field][Temporary Fields]]
+[https://github.com/andreabord/refatoracao/wiki/Object‐Orientation Abusers:-Temporary Field][Temporary Fields]
 
 
 
