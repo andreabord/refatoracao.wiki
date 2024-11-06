@@ -11,7 +11,7 @@ O problema resulta em duplicação de código e também dificulta o entendimento
 
 ## Exemplo:
 
-Os trechos de código abaixo representam duas classes (Carro e Caminhão) que implementam propriedades similares e métodos que realizam funções idênticas, porém com nomes diferentes. Tais métodos e propriedades são:
+Os trechos de código abaixo representam duas classes (**Carro** e **Caminhão**) que implementam propriedades similares e métodos que realizam funções idênticas, porém com nomes diferentes. Tais métodos e propriedades são:
 
 * Métodos em comum:
 > * “_**ligarMotor()**_” e “**_ligar()_**” - ambos responsáveis por ligar o motor do veículo. 
@@ -183,7 +183,7 @@ class Carro {
 ## Como resolver?
 A estratégia de refatoração que pode ser utilizada para resolver o problema é a [Extract Superclass](https://refactoring.guru/extract-superclass), que refere-se a criação de uma classe abstrata, a qual atua como uma superclasse ao implementar as propriedades e os métodos comuns entre classes subjacentes.
 
-Os exemplos de código abaixo demonstram a resolução do problema através da criação de uma classe abstrata denominada Veículo. Tanto a classe **Carro** quanto a classe **Caminhão** estendem a superclasse **Veículo**, herdando os métodos e propriedades em comuns.
+Os exemplos de código abaixo demonstram a resolução do problema através da criação de uma classe abstrata denominada **Veículo**. Tanto a classe **Carro** quanto a classe **Caminhão** estendem a superclasse **Veículo**, herdando os métodos e propriedades em comuns.
 
 
 ```typescript
@@ -317,6 +317,6 @@ export class Carro extends Veiculo {
 
 ```
 
-Assim, além de eliminar a duplicação de código, essa estratégia de refatoração torna as classes mais limpas e coesas, possibilitando que elas agrupem apenas as funcionalidades específicas associadas ao seu contexto.
+Assim, além de eliminar a duplicação de código, essa estratégia de refatoração torna as classes mais limpas e coesas, possibilitando que elas agrupem apenas funcionalidades específicas associadas ao seu contexto.
 
 
