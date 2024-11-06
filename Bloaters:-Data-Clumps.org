@@ -15,4 +15,4 @@ idade = 30
 email = "maria.silva@example.com"
 
 registrar_usuario(nome, sobrenome, idade, email)
-exibir_usuario(nome, sobrenome, idade, email) ```
+exibir_usuario(nome, sobrenome, idade, email)
