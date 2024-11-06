@@ -3,6 +3,8 @@
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Parameter-List][Long Parameter List]]
 
+[[https://github.com/andreabord/refatoracao/wiki/Long-Method][Long Method]]
+
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Method_][Long Method - Mateus]]
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Data-Clumps][Data Clumps]]
