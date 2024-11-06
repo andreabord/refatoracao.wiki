@@ -6,6 +6,7 @@ Esse problema ocorre quando a subclasse herda métodos que não são necessário
 # Qual o problema?
 Quando há herança inadequada, o design do código se torna confuso e difícil de manter. A subclasse acaba sobrecarregada com métodos que não fazem sentido no seu contexto, resultando em um código de baixa coesão e menos intuitivo.
 # Exemplo:
+No caso do trecho de código a seguir, a classe Pinguim herda o método voar() que não faz sentido para ela.
 ```python
 # Superclasse
 class Ave:
@@ -22,8 +23,11 @@ class Pinguim(Ave):
 
 
 ```
-Nesse caso, a classe Pinguim herda o método voar() que não faz sentido para ela.
+
 # Como resolver?
+O método voar() foi removido da subclasse Pinguim e a herança foi substituída por um objeto ComportamentoNado, que encapsula a funcionalidade de nadar.
+A classe Pinguim agora delega a responsabilidade de nadar ao objeto ComportamentoNado e não herda mais métodos indesejados.
+A solução a seguir é baseada na "Replace Subclass with Delegate" presente no livro de Martin Fowler.
 ```python
 class AveQueVoa:
     def __init__(self, nome):
@@ -54,6 +58,3 @@ passaro = AveQueVoa("Andorinha")
 passaro.voar()
 
 ```
-O método voar() foi removido da subclasse Pinguim e a herança foi substituída por um objeto ComportamentoNado, que encapsula a funcionalidade de nadar.
-
-A classe Pinguim agora delega a responsabilidade de nadar ao objeto ComportamentoNado e não herda mais métodos indesejados.
