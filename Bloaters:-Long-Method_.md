@@ -53,3 +53,38 @@ Public Class pessoa {
     }
 }
 ```
+O método CalcularImpostoDeRenda() é longo, o que dificulta a flexibilidade e legibilidade do código.
+aplicando o padrão Replace Method with Method Object:
+
+```java
+Public Class pessoa {
+    private Double salarioBruto;
+    private Double dependentes;
+    
+    public Double calcularImpostoRenda() {
+        CalculoImpostoDeRenda calculo = new CalculoImpostoDeRenda(salarioBruto, dependentes);
+        return caculo.calcular();
+    }
+}
+
+Public class CalculoImpostoDeRenda{
+    private Double salarioBruto;
+    private Double dependentes;
+    Private Double aliquota;
+    Private Double deducao;
+
+    public CalculoImpostoDeRenda(Double salarioBruto, Double dependentes) {
+        this.salarioBruto = salarioBruto;
+        this.dependentes = dependentes;
+    }
+    
+    public Double getBaseCalculo () {
+        return this.salarioBruto - (this.dependentes * 189.59);   
+    }
+    
+    Public Double calcularImposto(){
+        Double imposto = (getBaseCalculo() * getAliquota()) - getDeducao();
+    }
+    //Restante do codigo
+}
+
