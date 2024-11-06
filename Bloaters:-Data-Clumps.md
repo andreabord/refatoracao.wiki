@@ -1,6 +1,6 @@
 * O que São data Clumps:
 
-Em resumo, são variáveis que se repetem durante o código, mas que poderiam ser alteradas por um objeto. Essa alteração pode ajudar na manutenção e prevenção de erros por conta de uma repetição sem necessidade dessas variáveis
+Em código, Data Clumps são grupos de variáveis que aparecem repetidamente juntas em várias partes, mas que poderiam ser organizadas em uma estrutura única, como um objeto.
 
 * Exemplo sem a refatoração: 
 
@@ -20,7 +20,8 @@ registrar_usuario(nome, sobrenome, idade, email)
 exibir_usuario(nome, sobrenome, idade, email)
 ```
 
-Nesse exemplos podemos verificar que o código está com variáveis repetidas em diferentes métodos. Agora mostraremos o código corrigido, usando o encapsulamento de uma classe.
+Neste exemplo, temos as funções registrar_usuario e exibir_usuario, que recebem várias variáveis relacionadas ao usuário: nome, sobrenome, idade e email. A repetição dessas variáveis torna o código mais propenso a erros, o problema é que a repetição de variáveis relacionadas cria um Data Clump e torna o código mais suscetível a erros, especialmente se os dados de um usuário precisarem ser alterados ou transferidos para outra função.
+
 
 * Código refatorado: 
 
@@ -43,3 +44,7 @@ produto = Produto("Camiseta", 50, 3, 10)
 calcular_total(produto)
 exibir_produto(produto)
 ```
+
+* Resumo: 
+
+Em resumo os Data Clumps são variáveis que se repetem sem necessidade durante o código, como mostrado no exemplo. Essas variáveis podem ser combinadas e formar um objeto, como feito no segundo exemplo 
