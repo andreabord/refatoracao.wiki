@@ -87,4 +87,8 @@ Public class CalculoImpostoDeRenda{
     }
     //Restante do codigo
 }
+```
+Neste novo código, a lógica do cálculo é encapsulada dentro da classe CalculoImpostoDeRenda que é chamada na classe pessoa. 
+
+Separando a lógica facilita a manutenção do código tornado a mais flexível e a reutilização do código, visto que a classe de calculo do imposto de renda pode ser utilizada em outros contextos.
 
