@@ -60,4 +60,4 @@ passaro.voar()
 ```
 ## Referências:
 FOWLER, Martin. **Refactoring:** improving the desing of existing code. 2. ed. Estados Unidos da América: Pearson Education, 2019.
-PRIMITIVE Obsession. Disponível em: https://refactoring.guru/smells/primitive-obsession. Acesso em: 05 nov. 2024.
+REFUSED BEQUEST. Disponível em: https://refactoring.guru/smells/refused-bequest. Acesso em: 05 nov. 2024.
