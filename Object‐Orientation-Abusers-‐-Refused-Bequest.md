@@ -1,5 +1,5 @@
 ## Refused Bequest - O que é?
-O tipo Refused Bequest acontece quando, em um domínio de herança, uma determinada subclasse herda métodos que não são utilizados por ele, o termo Bequest denota que uma pessoa pode transferir seus pertences por meio de um testamento para outra pessoa, uma herdeira, porém essa pessoa pode rejeitar (Refuse) aquele testamento então, Refused Bequest (Legado Rejeitado) diz respeito a uma herança que não é utilizada.
+   O tipo Refused Bequest acontece quando, em um domínio de herança, uma determinada subclasse herda métodos que não são utilizados por ele, o termo Bequest denota que uma pessoa pode transferir seus pertences por meio de um testamento para outra pessoa, uma herdeira, porém essa pessoa pode rejeitar (Refuse) aquele testamento então, Refused Bequest (Legado Rejeitado) diz respeito a uma herança que não é utilizada.
 
 ## O problema
 Nesse tipo de code smell, Uma classe herdeira de uma superclasse, que implementa os métodos da superclasse, acaba não utilizando um ou mais métodos, fazendo que aquele trecho de código seja um Código Morto (Dead Code)
