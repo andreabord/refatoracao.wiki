@@ -9,9 +9,3 @@
 
 [[https://github.com/andreabord/refatoracao/wiki/Large-Class][Large Class]]
 
-
-```java
-public class Main {
-  int x = 5;
-}
-```
