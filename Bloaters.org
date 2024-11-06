@@ -7,7 +7,7 @@
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Data-Clumps][Data Clumps]]
 
-
+[[https://github.com/andreabord/refatoracao/wiki/Large-Class][Large Class]]
 
 
 ```java
