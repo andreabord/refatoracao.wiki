@@ -49,4 +49,12 @@ Agora, pinguim herda todas a características de animal e não de pássaro, assi
 
 ### Segunda Forma
 
-No segundo exemplo, imagine o seguinte trecho de código que representa um contracheque, ou seja, um documento que detalha o pagamento de um funcionário por um determinado período
+No segundo exemplo, veja o seguinte trecho de código que representa um contracheque, ou seja, um documento que detalha o pagamento de um funcionário por um determinado período
+
+```java
+public class Pagamento{
+   private double taxaHora;
+   private double horasTrabalhadas;
+   private double horaExtra;
+}
+```
