@@ -6,27 +6,52 @@ Esse problema ocorre quando a subclasse herda métodos que não são necessário
 # Qual o problema?
 Quando há herança inadequada, o design do código se torna confuso e difícil de manter. A subclasse acaba sobrecarregada com métodos que não fazem sentido no seu contexto, resultando em um código de baixa coesão e menos intuitivo.
 # Exemplo:
-
-# Como resolver?
-
 ```python
-class Funcionario:
- def _init__(self, salario):
-  self.salario = salario
- def calcula_salario(self):
-  print(f"Calculando salário: {self.salario}")
- def aplica_bonus(self):
-  print("Aplicando bônus para funcionário")
- def relatorio_desempenho (self):
-  print("Relatório de desempenho do funcionário")
-class Estagiario:
- def __init__(self, salario):
-  self.funcionario = Funcionario(salario)
- def calcula_salario(self):
-  self.funcionario.calcula_salario()
+# Superclasse
+class Ave:
+    def __init__(self, nome):
+        self.nome = nome
+    
+    def voar(self):
+        print(f"{self.nome} está voando!")
 
-# Exemplo de uso
-estagiario = Estagiario(1500.0)
-estagiario.calcula_salario()
+# Subclasse que não deveria herdar `voar`
+class Pinguim(Ave):
+    def nadar(self):
+        print(f"{self.nome} está nadando!")
+
 
 ```
+# Como resolver?
+```python
+class AveQueVoa:
+    def __init__(self, nome):
+        self.nome = nome
+
+    def voar(self):
+        print(f"{self.nome} está voando!")
+
+class Pinguim:
+    def __init__(self, nome):
+        self.nome = nome
+        self.comportamento_nado = ComportamentoNado()
+
+    def nadar(self):
+        self.comportamento_nado.nadar(self.nome)
+
+class ComportamentoNado:
+    @staticmethod
+    def nadar(nome):
+        print(f"{nome} está nadando!")
+
+# Uso
+pinguim = Pinguim("Pingu")
+pinguim.nadar()
+
+# Outro exemplo para ave que voa
+passaro = AveQueVoa("Andorinha")
+passaro.voar()
+
+```
+O método voar() foi removido da subclasse Pinguim e a herança foi substituída por um objeto ComportamentoNado, que encapsula a funcionalidade de nadar.
+A classe Pinguim agora delega a responsabilidade de nadar ao objeto ComportamentoNado e não herda mais métodos indesejados.
