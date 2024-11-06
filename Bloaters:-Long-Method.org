@@ -1,0 +1,2 @@
+* O que é:
+O tipo long method se refere a métodos que desempenham muitas funções e que possuem muitas linhas de código.
