@@ -1,7 +1,7 @@
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Primitive-Obsession][Primitive Obsession]]
 
-[[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Parameter-List][Long Parameter List]]
+[[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Parameter-List][Long Parameter List - Iuri e Vitor]]
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Method][Long Method - Mateus]]
 
