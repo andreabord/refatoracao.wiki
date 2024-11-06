@@ -22,6 +22,7 @@ class Pinguim(Ave):
 
 
 ```
+Nesse caso, a classe Pinguim herda o método voar() que não faz sentido para ela.
 # Como resolver?
 ```python
 class AveQueVoa:
@@ -54,4 +55,5 @@ passaro.voar()
 
 ```
 O método voar() foi removido da subclasse Pinguim e a herança foi substituída por um objeto ComportamentoNado, que encapsula a funcionalidade de nadar.
+
 A classe Pinguim agora delega a responsabilidade de nadar ao objeto ComportamentoNado e não herda mais métodos indesejados.
