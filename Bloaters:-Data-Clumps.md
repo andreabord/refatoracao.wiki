@@ -26,23 +26,23 @@ Neste exemplo, temos as funções registrar_usuario e exibir_usuario, que recebe
 * Código refatorado: 
 
 ```python
-class Produto:
-    def __init__(self, nome, preco, quantidade, desconto):
+class Usuario:
+    def __init__(self, nome, sobrenome, idade, email):
         self.nome = nome
-        self.preco = preco
-        self.quantidade = quantidade
-        self.desconto = desconto
-        
+        self.sobrenome = sobrenome
+        self.idade = idade
+        self.email = email
 
-def calcular_total(produto):
+def registrar_usuario(usuario):
     pass
 
-def exibir_produto(produto):
-    print(f"{produto.nome}: R${produto.preco} - {produto.quantidade} unidades - {produto.desconto}% de desconto")
-    
-produto = Produto("Camiseta", 50, 3, 10)
-calcular_total(produto)
-exibir_produto(produto)
+def exibir_usuario(usuario):
+    print(f"{usuario.nome} {usuario.sobrenome}, {usuario.idade} anos - {usuario.email}")
+
+usuario = Usuario("Maria", "Silva", 30, "maria.silva@example.com")
+
+registrar_usuario(usuario)
+exibir_usuario(usuario)
 ```
 
 * Resumo: 
