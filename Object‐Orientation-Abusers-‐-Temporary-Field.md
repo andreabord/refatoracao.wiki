@@ -26,7 +26,7 @@ pedido2.aplicar_desconto()
 
 O problema desse código é que o atributo codigo_desconto é um Temporary Field, isso porque só é utilizado quando um pedido tem desconto e quando ele não é necessário, ele fica na classe "Pedido" como um campo vazio, o que poderia causar uma confusão e tornar o código menos claro.
 
-*Código refatorado
+* Código refatorado
 
 ```python
 class Desconto:
