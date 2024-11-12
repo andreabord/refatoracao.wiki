@@ -43,7 +43,7 @@ Neste exemplo, a classe Account possui métodos que verificam se o saldo é supe
 
 ## Refatoração
 
-Para resolver esse problema, podemos extrair a lógica de verificação para um método privado comum, evitando a repetição de código e facilitando futuras manutenções (Extract Method).
+Para resolver esse problema, podemos extrair a lógica de verificação para um método privado comum, evitando a repetição de código e facilitando futuras manutenções (_**Move Method**_) https://refactoring.guru/move-method.
 
 ```java
 
