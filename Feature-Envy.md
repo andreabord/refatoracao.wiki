@@ -72,7 +72,7 @@ class Cliente{
 }
 
 ```
-Referências Bibliográficas; 
+### Referências Bibliográficas; 
 
 GURU, Refactoring. Code Smells: refactoring. refactoring. 2024. Disponível em: https://refactoring.guru/pt-br/refactoring/smells. Acesso em: 12 nov. 2024.
 
@@ -84,7 +84,8 @@ LEIVA, Jesús Mejías. Code Smell: shotgun surgery. Shotgun Surgery. 2023. Origi
 
 S, Pavan Kumar. Refactoring: code smells-couplers. Code Smells-Couplers. 2022. Publicado em TestVagrant. Disponível em: https://medium.com/testvagrant/refactoring-code-smells-couplers-d85d725a4d8f. Acesso em: 12 nov. 2024
 
-Códigos tirados de;
+### Códigos tirados de;
+
 Code maze em code-maze.com
 (https://code-maze.com/csharp-refactoring-bloated-code/
  https://github.com/andreabord/refatoracao/wiki/Object%E2%80%90Orientation-Abusers-%E2%80%90-Refused-Bequest)
