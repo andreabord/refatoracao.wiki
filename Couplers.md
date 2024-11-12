@@ -9,3 +9,5 @@ Página dos code smells do tipo Couplers
 [Middle Man - Arthur e Marx](https://github.com/andreabord/refatoracao/wiki/Middle-Man-‐-Arthur-e-Marx)
 
 [Feature Envy - Mateus](https://github.com/andreabord/refatoracao/wiki/Feature-Envy)
+
+[Long Parameter List - Jessé e Norton](https://github.com/andreabord/refatoracao/wiki/Couplers:-Inappropriate-Intimacy-%E2%80%90-Jess%C3%A9-e-Norton)
