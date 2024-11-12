@@ -7,3 +7,5 @@ Página dos code smells do tipo change preventers
 [[https://github.com/andreabord/refatoracao/wiki/Change-Preventers:-Shotgun-Surgery_mateus][Shotgun Surgery - Mateus]]
 
 [[https://github.com/andreabord/refatoracao/wiki/Change-Preventers:-Divergent-Change_][Divergent Change - Arthur e Sam]]
+
+[[https://github.com/andreabord/refatoracao/wiki/Shotgun-Surgery-‐-Arthur-e-Marx][Shotgun Surgery - Arthur e Marx]]
