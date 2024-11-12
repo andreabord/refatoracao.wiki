@@ -12,7 +12,7 @@ Deixa o código mais confuso e dificulta a manutenção, aumentando as chances d
 
 ## Exemplo:
 
-Abaixo vemos que a classe "main" tem um método para calcular o total de itens da classe ListaLigada<T> interagindo demasiadamente com a mesma e causando um alto acoplamento.
+Abaixo vemos que a classe "main" tem um método para calcular o total dos valores dos itens da classe ListaLigada<T> interagindo demasiadamente com a mesma e causando um alto acoplamento.
 
 ```java
 public class ListaLigada<T> {
