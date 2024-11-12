@@ -7,7 +7,7 @@ Quando utilizamos muitas operações fora do escopo do objetivo da assinatura de
 
 
 ## Como Resolver?
-Podemos resolver apenas dividindo aquele método em sub métodos, em que, cada um terá uma função específica que antes eram desempenhadas por aquele método.  Utilizando o padrão Replace Temporary With Query (Substituir uma Variável Temporária por um Método) e Replace Method with Method Object (Substituir métodos por por “objetos”).
+Podemos resolver apenas dividindo aquele método em sub métodos, em que, cada um terá uma função específica que antes eram desempenhadas por aquele método.  Utilizando o padrão **Replace Temp With Query** (Substituir uma Variável Temporária por um Método) e **Replace Method with Method Object** (Substituir métodos por por “objetos”).
 
 Padrão Replace Temporary With Query; encapsulamos uma variável local em um método, por exemplo:
 
