@@ -7,3 +7,5 @@ Página dos codes smells do tipo Dispensable
 [[https://github.com/andreabord/refatoracao/wiki/Dispensables:-Comments][Comments]]
 
 [[https://github.com/andreabord/refatoracao/wiki/Dispensables:-Speculative-Generality][Speculative Generality - Mateus]]
+
+[[https://github.com/andreabord/refatoracao/wiki/Dead-Code-‐-Arthur-e-Marx][Dead Code - Arthur e Marx]]
