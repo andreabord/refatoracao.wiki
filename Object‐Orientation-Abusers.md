@@ -12,6 +12,6 @@ Página dos code smells do tipo [Object-Orientation Abusers]
 
 [Refused Bequest - Arthur e Marx](https://github.com/andreabord/refatoracao/wiki/Refused-Bequest)
 
-[Refused Bequest - Luiz e Messias](https://github.com/andreabord/refatoracao/wiki/Object%E2%80%90Orientation-Abusers:-Refused-Bequest)
+[Refused Bequest - Luiz e Messias](https://github.com/andreabord/refatoracao/wiki/Object%E2%80%90Orientation-Abusers:-Refused-Bequest-%E2%80%90-Luiz-e-Messias)
 
 [Temporary Field - Jessé e Norton](https://github.com/andreabord/refatoracao/wiki/Object%E2%80%90Orientation-Abusers:-Temporary-Field-%E2%80%90-Jess%C3%A9-e-Norton)
