@@ -2,4 +2,6 @@ Página dos codes smells do tipo Dispensable
 
 [[https://github.com/andreabord/refatoracao/wiki/Dispensables:-Lazy-Class][Lazy Class]]
 
+[[https://github.com/andreabord/refatoracao/wiki/Dispensables:-Lazy-Class-iuri-vitor][Lazy Class - Iuri e Vitor]]
+
 [[https://github.com/andreabord/refatoracao/wiki/Dispensables:-Comments][Comments]]
