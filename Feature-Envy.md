@@ -87,8 +87,10 @@ S, Pavan Kumar. Refactoring: code smells-couplers. Code Smells-Couplers. 2022. P
 Códigos tirados de;
 Code maze em code-maze.com
 (https://code-maze.com/csharp-refactoring-bloated-code/
- )
+ https://github.com/andreabord/refatoracao/wiki/Object%E2%80%90Orientation-Abusers-%E2%80%90-Refused-Bequest)
+
 Medium em medium.com
 (https://medium.com/testvagrant/refactoring-code-smells-couplers-d85d725a4d8f)
+
 Dev em DEV.to
 (https://dev.to/producthackers/code-smell-shotgun-surgery-2k30)
