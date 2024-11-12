@@ -1,6 +1,6 @@
 # O que é?
 Uma Data Class é uma classe que armazena dados sem comportamentos significativos, composta principalmente de campos públicos com poucos métodos ou nenhum. Ela frequentemente surge quando os dados são organizados em classes sem encapsulamento, o que permite que outras partes do sistema acessem e modifiquem esses dados diretamente, resultando em um código difícil de manter e propenso a erros.
-# Qual problema?
+# Qual é o problema?
 O problema com Data Classes está em que elas quebram o princípio de encapsulamento, um dos pilares da programação orientada a objetos. Quando uma classe é usada apenas como um conjunto de dados, com atributos públicos ou getters e setters sem controle, isso permite que outras classes acessem e modifiquem os dados diretamente. Esse acesso descontrolado aumenta a complexidade do sistema e dificulta o controle sobre a manipulação dos dados, além de tornar o código mais suscetível a erros e inconsistências.
 ## Exemplo:
 Por exemplo uma classe Pedido que possui uma lista pública de itens. Por ser pública, qualquer código externo pode modificar essa lista sem passar por métodos controlados, o que compromete a integridade dos dados.
