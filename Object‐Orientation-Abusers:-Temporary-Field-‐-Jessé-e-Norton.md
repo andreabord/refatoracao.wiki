@@ -1,6 +1,6 @@
 ## O que é?
 
-É um problema que ocorre quando um campo temporário de uma classe é usado somente em determinada circunstância.
+É um problema que ocorre quando um atributo temporário de uma classe é usado somente em determinada circunstância.
 
 ## Como ocorre?
 
