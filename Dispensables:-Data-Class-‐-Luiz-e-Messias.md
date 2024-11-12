@@ -24,7 +24,7 @@ print(pedido.itens)
 Ao permitir o acesso direto ao atributo `itens`, o código quebra o princípio de encapsulamento. Isso significa que qualquer parte do programa pode alterar a lista de `itens` diretamente, o que pode levar a alterações inesperadas, dificultando o controle e a rastreabilidade de modificações.
 
 # Como resolver? 
-Para resolver esse problema, usamos a refatoração **Encapsulate Field** (Encapsular Campo). Vamos tornar a coleção `itens` privada, acessível apenas por meio de métodos dedicados. Esses métodos permitem que alterações sigam regras específicas de negócio, aumentando a segurança e o controle sobre a manipulação dos dados.
+Para resolver esse problema, usamos a refatoração **Encapsulate Record** (Encapsular Registro), presente no livro Refactoring, de Martin Fowler. Vamos tornar a coleção `itens` privada, acessível apenas por meio de métodos dedicados. Esses métodos permitem que alterações sigam regras específicas de negócio, aumentando a segurança e o controle sobre a manipulação dos dados.
 
 # Refatoração do exemplo:
 ```python
