@@ -1,11 +1,11 @@
 ## O que é?
-    Change Preventers, ou Preventores de alteração, acontecem quando, em um desenvolvimento de software, caso você precise alterar um código de alguma classe / método essa alteração precisará ser feita em outras partes do código
+Change Preventers, ou Preventores de alteração, acontecem quando, em um desenvolvimento de software, caso você precise alterar um código de alguma classe / método essa alteração precisará ser feita em outras partes do código
 
 ## Como ocorre?
-    Shotgun Surgery acontece quando há pequenas alterações em diversas partes do código / programa, o problema ocorre quando uma única responsabilidade foi dividida entre um grande número de classes
+Shotgun Surgery acontece quando há pequenas alterações em diversas partes do código / programa, o problema ocorre quando uma única responsabilidade foi dividida entre um grande número de classes
 
 Exemplo de codigo:
-	No código abaixo, temos uma aplicação bancária com métodos de transferência de valores entre contas, imagine que nesse banco as transferências possuem um balanço mínimo para poder ocorrerem
+No código abaixo, temos uma aplicação bancária com métodos de transferência de valores entre contas, imagine que nesse banco as transferências possuem um balanço mínimo para poder ocorrerem
 
 ```java
 public class Account {
@@ -28,9 +28,9 @@ public class Account {
     } 
 }
 ```
-    Nesse caso, se o balanço mínimo for alterado, ambos os métodos precisariam ser alterados manualmente, o que dificulta a manutenção e favorece a chance de ocorrer bugs e erros.
+Nesse caso, se o balanço mínimo for alterado, ambos os métodos precisariam ser alterados manualmente, o que dificulta a manutenção e favorece a chance de ocorrer bugs e erros.
 
-    Para solucionarmos esse problema podemos encapsular o processo em um método, em casos mais extremo no qual uma classe inteira precisa ser mudada, delega-se aquela função ou método em uma classe nova
+Para solucionarmos esse problema podemos encapsular o processo em um método, em casos mais extremo no qual uma classe inteira precisa ser mudada, delega-se aquela função ou método em uma classe nova
 
 ```java
 public class Account { 
