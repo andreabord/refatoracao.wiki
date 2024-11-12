@@ -7,3 +7,5 @@ Página dos code smells do tipo [Object-Orientation Abusers]
 [Temporary Field - Sam e Arthur](https://github.com/andreabord/refatoracao/wiki/Object%E2%80%90Orientation-Abusers-%E2%80%90-Temporary-Field)
 
 [Refused Bequest - Mateus](https://github.com/andreabord/refatoracao/wiki/Object%E2%80%90Orientation-Abusers-%E2%80%90-Refused-Bequest)
+
+[Refused Bequest - Arthur e Marx](https://github.com/andreabord/refatoracao/wiki/Refused-Bequest)
