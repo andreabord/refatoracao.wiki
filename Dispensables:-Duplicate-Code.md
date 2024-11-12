@@ -154,11 +154,13 @@ import { DefaultEntity } from "./default-entity";
 export class Product extends DefaultEntity {
   name: string;
   price: number;
+  stock: number;
 
   constructor(name: string, price: number) {
     super();
     this.name = name;
     this.price = price;
+    this.stock = stock;
   }
 }
 ```
@@ -190,6 +192,7 @@ export class Customer extends DefaultEntity {
 * A classe **EntityDefaultService** define um serviço (_service_) genérico, que oferece operações **CRUD** para uma coleção de itens do tipo **T**, que estende a classe **DefaultEntity**.
 
 > O **T** é um **parâmetro genérico**. Ele representa um tipo genérico que será definido quando a classe **EntityDefaultService** for instanciada, garantindo que o serviço seja reutilizável para diferentes tipos de entidades, sem precisar duplicar código.
+> O T é restrito a tipos que estendem a classe DefaultEntity (isto é indicado pela sintaxe T extends DefaultEntity), o que significa que qualquer tipo passado para T deve ter, no mínimo, a estrutura da DefaultEntity.
 
 ```typescript
 import { DefaultEntity } from "../entities/default-entity";
@@ -229,7 +232,9 @@ import { Customer } from "../entities/customer.entity";
 import { EntityDefaultService } from "./entity-default-service";
 
 export class CustomerService extends EntityDefaultService<Customer> {
-  // Implementação de métodos específicos de Customer.
+    findByEmail(email: string): Customer | undefined {
+    return this.items.find((customer) => customer.email === email);
+  }
 }
 
 ```
@@ -238,12 +243,46 @@ import { Product } from "../entities/product.entity";
 import { EntityDefaultService } from "./entity-default-service";
 
 export class ProductService extends EntityDefaultService<Product> {
-  // Implementação de métodos específicos de Product.
-
+    isInStock(productId: string): boolean {
+    const product = this.read(productId);
+    return product ? product.stock > 0 : false;
+  }
 }
 ```
 
+## Exemplo de Uso
+* **Customer**
+```typescript
+const customerService = new CustomerService();
 
+const customer1 = new Customer("1", "Alice", "alice@example.com");
+customerService.create(customer1);
+
+console.log(customerService.read("1"));
+
+customerService.update("1", { name: "Alice Updated" });
+
+console.log(customerService.findByEmail("alice@example.com"));
+
+customerService.delete("1");
+```
+* **Product**
+```typescript
+const productService = new ProductService();
+
+const product1 = new Product("1", "Laptop", 1500, 10);
+productService.create(product1);
+
+console.log(productService.read("1"));
+
+productService.update("1", { price: 1400, stock: 8 });
+
+console.log(productService.isInStock("1")); // true
+
+console.log(productService.findByPriceRange(1000, 1600));
+
+productService.delete("1");
+```
 
 
 
