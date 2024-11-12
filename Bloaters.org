@@ -5,9 +5,12 @@
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Method_][Long Method - Mateus]]
 
+[[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Parameter-List-%E2%80%90-Jess%C3%A9-e-Norton][Long Parameter List - Jessé e Norton]]
+
 [[https://github.com/andreabord/refatoracao/wiki/Long-Method][Long Method - Maiara e Natalia]]
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Data-Clumps][Data Clumps]]
 
 [[https://github.com/andreabord/refatoracao/wiki/Large-Class-‐-Arthur-e-Marx][Large Class - Arthur e Marx]]
+
 
