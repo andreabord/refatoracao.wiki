@@ -35,7 +35,7 @@ Neste exemplo, a classe Empresa serve apenas para redirecionar o pedido de ender
 
 ## Refatoração
 
-Para resolver esse problema, podemos remover os métodos intermediários e acessar diretamente as informações necessárias. https://refactoring.guru/remove-middle-man
+Para resolver esse problema, podemos remover os métodos intermediários e acessar diretamente as informações necessárias. (Remove Middle Man) https://refactoring.guru/remove-middle-man
 
 ```python
 
