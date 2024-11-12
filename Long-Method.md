@@ -131,7 +131,7 @@ private _calculatePartialCount(type: ToneOscillatorType): number {
             return this._partialCount + 1;
         }
         this._partialCount = 0;
-        return 1; // Default count for other types
+        return 1; 
     }
 }
 
