@@ -1,7 +1,3 @@
-Aqui está o modelo sobre o code smell **Switch Statements**, com uma solução baseada no trabalho de Martin Fowler:
-
----
-
 **Object‐Orientation Abusers: Switch Statements**
 
 **O que é?**  
