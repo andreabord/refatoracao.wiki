@@ -28,6 +28,10 @@ class ProcessadorDePedido:
 
 **Acoplamento**: A lógica de estoque e notificação estão fortemente acopladas ao processamento de pedidos.
 
+## Refatoração
+
+A refatoração separou a classe ProcessadorDePedido em GerenciadorDeEstoque e Notificacao, distribuindo responsabilidades para facilitar a manutenção.
+
 ## Código Refatorado
 
 ```python
@@ -55,5 +59,10 @@ class ProcessadorDePedido:
         self.gerenciador_estoque.atualizar_estoque(self.pedido['itens'])
         self.notificacao.enviar_notificacao_pedido(self.pedido['email_cliente'])
 ```
+
+## Explicação da Refatoração
+
+ProcessadorDePedido agora apenas coordena, enquanto GerenciadorDeEstoque e Notificacao cuidam de suas funções específicas, simplificando a estrutura e tornando o código mais fácil de modificar.
+
 
 
