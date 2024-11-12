@@ -9,7 +9,7 @@ Podemos tratar esse problemas de duas formas.
 
 ### Priemeira Forma
 
-Na primeira forma; se a herança for apropriada, extraia todos os campos e métodos necessários à subclasse da classe pai e coloque-os em uma nova superclasse e defina ambas as classes para herdarem dela 
+Na primeira forma; se a herança for apropriada, extraia todos os campos e métodos necessários à subclasse da classe pai e coloque-os em uma nova superclasse e defina ambas as classes para herdarem dela - [Extract Superclass](https://refactoring.guru/extract-superclass)
 
 Veja o seguinte trecho de código:
 ```java
@@ -91,6 +91,7 @@ public class Empregado extends Pagamento{
 É fácil obter o valor do pagamento do funcionário chamando o método “CalculatePay()”  no objeto “Employee”porém, essa lógia não é ideal, pois temos um relacionamento “É-um” entre pagamento e empregado, o quê, semanticamente é incorreto pois um funcionário não é um contra-cheque ou um tipo de contra-cheque e, ao herdar Paycheck, detalhes de como o pagamento é calculado (taxa horária, horas trabalhadas e hora extra) se tornam públicos para a classe empregado, o que pode não ser desejável. 
 
 Nesse caso utilizar o padrão “Substituir a herança por delegação” faz sentido.
+[Replace Inheritence With Delegation](https://refactoring.guru/replace-inheritance-with-delegation)
 
 ```java
 public class Empregado{
