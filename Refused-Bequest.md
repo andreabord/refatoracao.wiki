@@ -23,7 +23,7 @@ Neste exemplo, a classe Dog herda de Animal, mas sobrescreve o método makeSound
 
 ## Refatoração
 
-Uma abordagem para resolver o Refused Bequest é substituir a herança por delegação (Replace Inheritance with Delegation.). Isso envolve remover a relação de herança e, em vez disso, incluir uma instância da classe original como um campo na nova classe, delegando a ela as responsabilidades necessárias.
+Uma abordagem para resolver o Refused Bequest é substituir a herança por delegação (Replace Inheritance with Delegation.) https://refactoring.guru/replace-inheritance-with-delegation. Isso envolve remover a relação de herança e, em vez disso, incluir uma instância da classe original como um campo na nova classe, delegando a ela as responsabilidades necessárias.
 
 ```java
 
