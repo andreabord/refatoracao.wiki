@@ -7,3 +7,5 @@ Página dos code smells do tipo Couplers
 [Inappropriate Intimacy](https://github.com/andreabord/refatoracao/wiki/Inappropriate-Intimacy)
 
 [Middle Man - Arthur e Marx](https://github.com/andreabord/refatoracao/wiki/Middle-Man-‐-Arthur-e-Marx)
+
+[Feature Envy - Mateus](https://github.com/andreabord/refatoracao/wiki/Feature-Envy)
