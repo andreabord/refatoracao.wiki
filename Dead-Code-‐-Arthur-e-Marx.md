@@ -45,7 +45,7 @@ Neste código, as funções **find_user_by_id** e **update_user_email** não sã
 
 ## Refatoração
 
-A abordagem mais direta para lidar com código morto é identificá-lo e removê-lo do código-base. Boas IDE`s podem auxiliar na detecção de tais trechos.
+A abordagem mais direta para lidar com código morto é identificá-lo e removê-lo do código-base (_**Remove Parameter**_) https://refactoring.guru/remove-parameter. Boas IDE`s podem auxiliar na detecção de tais trechos.
 
 ```python
 
