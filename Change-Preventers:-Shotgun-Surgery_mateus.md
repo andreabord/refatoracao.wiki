@@ -59,3 +59,4 @@ public class Account {
 }
 
 ```
+Agora o código está encapsulado em um novo método criado para isso, caso haja alguma mudança, apenas o método que calcula a lógica do balanço será alterado
