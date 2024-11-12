@@ -1,0 +1,38 @@
+## O que é?
+Couplers são aqueles códigos que contribuem para um acoplamento excessivo entre classes e métodos.
+
+## Como ocorre?
+Featury Envy acontece quando uma classe A utiliza recursos de uma classe B mais do que a própria classe B. Acontece quando os campos de uma determinada classe são utilizados e movidos para outra classe.
+
+Exemplo de codigo:
+No exemplo seguinte, temos um codigo para recuperar dados de um cliente:
+
+```java
+public class informacaoContato{
+    public String streetName;
+    public String city;
+    public String state;
+
+
+    constructor(streetName,city,state){
+        this.streetName = streetName;
+        this.city=city;
+        this.state=state;
+    }
+}
+
+class Customer{
+    //Atributos e recursos... 
+   
+    constructor(customerName,streetName,city,state){
+        this.cusotmerName = customerName;
+        this.contactInformation = new ContactInformation(streetName,city,state);
+    }
+
+    getCustomerContactInformation(){
+        return `${this.contactInformation.streetName} ${this.contactInformation.city} 
+        ${this.contactInformation.state}`
+    }
+}
+
+```
