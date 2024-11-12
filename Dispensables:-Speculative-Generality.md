@@ -5,7 +5,7 @@ O tipo Speculative Gererality diz respeito há códigos que foram desenvolvidos 
 
 ## Como ocorre?
 
-Esse problema ocorre quando o códigos, classes, interfaces e abstrações que não são utilizadas no momento atual pelo programa, ou também, quando o código possui uma complexidade desnecessária para resolver problemas que poderiam ser resolvidos de forma mais “fácil”.
+Esse problema ocorre quando códigos, classes, interfaces e abstrações não são utilizadas no momento atual pelo programa, ou também, quando o código possui uma complexidade desnecessária para resolver problemas que poderiam ser resolvidos de forma mais “fácil”.
 
 Exemplo de código:
 
