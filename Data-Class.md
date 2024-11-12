@@ -14,7 +14,8 @@ pedido.itens.append("Item 1")
 pedido.itens.append("Item 2")
 pedido.itens.clear() 
 
-print(pedido.itens)```
+print(pedido.itens)
+```
 # Solução:
 Para resolver o problema, podemos encapsular a coleção itens, tornando-a privada e acessível apenas por métodos controlados. Esses métodos permitem que apenas o código autorizado faça alterações, garantindo que qualquer manipulação da lista siga as regras de negócio.
 ```python
