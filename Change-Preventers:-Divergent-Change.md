@@ -1,6 +1,6 @@
 # Documento de Refatoração de Código com Divergent Change
 
-**Divergent Change (Mudança Divergente)** ocorre quando uma classe precisa ser alterada para atender a diferentes tipos de mudanças, como lógica de negócio, atualização de estoque e envio de notificações. Esse problema geralmente indica que a classe tem múltiplas responsabilidades, dificultando a manutenção e introduzindo complexidade desnecessária.
+**Divergent Change** ocorre quando uma classe precisa ser alterada para atender a diferentes tipos de mudanças, como lógica de negócio, atualização de estoque e envio de notificações. Esse problema geralmente indica que a classe tem múltiplas responsabilidades, dificultando a manutenção e introduzindo complexidade desnecessária.
 
 **Código Original**
 
