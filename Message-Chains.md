@@ -9,11 +9,11 @@ Message Chains representam um alto nível de acoplamento entre classes, isso sig
 
 ## Exemplo message chains:
 Um objeto está chamando métodos de forma encadeada em outros objetos
-customer é o objeto principal do qual estamos partindo.
-getOrder() retorna um objeto Order.
-getDelivery() retorna um objeto Delivery.
-getAddress() retorna um objeto Address.
-getCity() retorna o nome da cidade como String.
+* customer é o objeto principal do qual estamos partindo.
+* getOrder() retorna um objeto Order.
+* getDelivery() retorna um objeto Delivery.
+* getAddress() retorna um objeto Address.
+* getCity() retorna o nome da cidade como String.
 Nesse caso para que customer possa acessar city, ele precisa saber que existem os métodos getOrder(), getDelivery(), getAddress(), e getCity(), o que cria uma forte dependência entre esses objetos.
 
 ```java
