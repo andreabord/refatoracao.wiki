@@ -30,8 +30,11 @@ public class Account {
 ```
 Nesse caso, se o balanço mínimo for alterado, ambos os métodos precisariam ser alterados manualmente, o que dificulta a manutenção e favorece a chance de ocorrer bugs e erros.
 
-Para solucionarmos esse problema podemos encapsular o processo em um método, em casos mais extremo no qual uma classe inteira precisa ser mudada, delega-se aquela função ou método em uma classe nova
+## Solução
 
+Para solucionarmos esse problema podemos encapsular o processo em um método, em casos mais extremo no qual uma classe inteira precisa ser mudada, delega-se aquela função ou método em uma classe nova - [Move Method](https://refactoring.guru/move-method) -- [Move Field](https://refactoring.guru/move-field)
+
+Se mover o código para a mesma classe deixa as classes originais quase vazias, tente se livrar dessas classes por meio de [Inline Class](https://refactoring.guru/inline-class)
 ```java
 public class Account { 
     private double amount; 
