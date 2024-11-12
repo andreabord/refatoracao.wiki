@@ -94,7 +94,7 @@ private _getRealImaginary(
 }
 ```
 ## Refatoração:
-Para refatorar o método _getRealImaginary, foi usada a estratégia de Extract Method, essa abordagem consiste em dividir um método longo em métodos menores, cada um responsável por uma parte específica da lógica, isso melhora a legibilidade e a manutenção do código.
+Para refatorar o método _getRealImaginary, foi usada a estratégia de [Extract Method](https://refactoring.guru/extract-method), essa abordagem consiste em dividir um método longo em métodos menores, cada um responsável por uma parte específica da lógica, isso melhora a legibilidade e a manutenção do código.
 Método principal simplificado, o método _getRealImaginary agora possui uma lógica mais clara, focando em controlar o fluxo de execução, enquanto a lógica específica é delegada para métodos auxiliares. O método _calculatePartialCount é responsável por determinar quantos "partials" devem ser calculados, com lógica clara e específica para os diferentes tipos de osciladores, ele retorna o número de parciais necessários e mantém a responsabilidade de calcular o tamanho da onda. O método _calculateRealImaginaryValues lida com a lógica para calcular os valores reais e imaginários com base no tipo de oscilador, mantendo o cálculo organizado. Essas soluções de refatoramento tem benefícios como facilitar a  legibilidade, manutenção e testes, ajudando a manter o código com as melhores práticas de desenvolvimento, melhorando sua qualidade geral.
 
 ```TypeScript
