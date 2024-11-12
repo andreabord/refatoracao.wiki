@@ -22,7 +22,6 @@ Todas as entidades de um sistema possuem algumas propriedades idênticas, como �
 
 Os blocos de código abaixo demonstram essa situação através de duas classes que representam duas entidades em um sistema (_**Customer**_ e **_Product_**) que possuem algumas propriedades idênticas, e duas classes que representam os _services_ correspondentes a cada entidade, que implementam métodos **_CRUD_** quase idênticos. 
 
-***
 * Entidades **Customer** e **Product**
 
 ```typescript
@@ -133,9 +132,7 @@ export class ProductService {
 ## Refatoração
 Nesse contexto, a estratégia de refatoração que pode ser utilizada é a **Extract Superclass**, que refere-se a criação de uma única superclasse que mantém todas as propriedades e funcionalidades semelhantes. Com base nisso, o código exemplificado acima foi refatorado através da criação de uma superclasse abstrata denominada **DefaultEntity** e de uma superclasse genérica denominada **EntityDefaultService**.
 
-***
-
-A classe abstrata **DefaultEntity** define as propriedades que todas as entidades do sistema devem ter, como o _id_ e os _timestamps_. 
+* A classe abstrata **DefaultEntity** define as propriedades que todas as entidades do sistema devem ter, como o _id_ e os _timestamps_. 
 
 ```typescript
 export abstract class DefaultEntity {
@@ -149,7 +146,7 @@ export abstract class DefaultEntity {
   }
 }
 ```
-Com isso, as classes de entidades **Customer** e **Product** estendem a entidade **DefaultEntity**, herdando todas as suas propriedades. Dessa forma, o código das entidades se torna mais limpo e mais fácil de entender, tornando-o responsável apenas pela definição das propriedades específicas da entidade em questão.
+* Com isso, as classes de entidades **Customer** e **Product** estendem a entidade **DefaultEntity**, herdando todas as suas propriedades. Dessa forma, o código das entidades se torna mais limpo e mais fácil de entender, tornando-o responsável apenas pela definição das propriedades específicas da entidade em questão.
 
 ```typescript
 import { DefaultEntity } from "./default-entity";
@@ -190,9 +187,9 @@ export class Customer extends DefaultEntity {
 }
 ```
 ***
-A classe **EntityDefaultService** define um serviço (_service_) genérico, que oferece operações **CRUD** para uma coleção de itens do tipo **T**, que estende a classe **DefaultEntity**.
+* A classe **EntityDefaultService** define um serviço (_service_) genérico, que oferece operações **CRUD** para uma coleção de itens do tipo **T**, que estende a classe **DefaultEntity**.
 
-O **T** é um **parâmetro genérico**. Ele representa um tipo genérico que será definido quando a classe **EntityDefaultService** for instanciada, garantindo que o serviço seja reutilizável para diferentes tipos de entidades, sem precisar duplicar código.
+> O **T** é um **parâmetro genérico**. Ele representa um tipo genérico que será definido quando a classe **EntityDefaultService** for instanciada, garantindo que o serviço seja reutilizável para diferentes tipos de entidades, sem precisar duplicar código.
 
 ```typescript
 import { DefaultEntity } from "../entities/default-entity";
@@ -223,11 +220,9 @@ export class EntityDefaultService<T extends DefaultEntity> {
   }
 }
 ```
-As classes **CustomerService** e **ProductService** estendem a classe **EntityDefaultService** e herdam os métodos **CRUD** que ela implementa, permitindo que concentrem suas responsabilidades na implementação de funcionalidades específicas do seu contexto em questão. 
+* As classes **CustomerService** e **ProductService** estendem a classe **EntityDefaultService** e herdam os métodos **CRUD** que ela implementa, permitindo que concentrem suas responsabilidades na implementação de funcionalidades específicas do seu contexto em questão. 
 
-Essa abordagem, além de tornar o código mais limpo e mais fácil de entender ao diminuir sua complexidade, também o torna mais fácil de manter, menos custoso, e diminui o risco de falhas. 
-
-Por exemplo, se houver alguma alteração na lógica de manipulação dos itens, isso pode ser feito diretamente na entidade **EntityDefaultService** e todas as classes que a estendem herdarão essas mudanças automaticamente.
+Essa abordagem, além de tornar o código mais limpo e mais fácil de entender ao diminuir sua complexidade, também o torna mais fácil de manter, menos custoso, e diminui o risco de falhas. Por exemplo, se houver alguma alteração na lógica de manipulação dos itens, isso pode ser feito diretamente na entidade **EntityDefaultService** e todas as classes que a estendem herdarão essas mudanças automaticamente.
 
 ```typescript
 import { Customer } from "../entities/customer.entity";
