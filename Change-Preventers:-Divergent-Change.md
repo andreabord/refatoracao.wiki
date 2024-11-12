@@ -14,7 +14,7 @@ class ProcessadorDePedido:
         print("Processando pedido:", self.pedido)
         for item in self.pedido['itens']:
             self.estoque.atualizar_estoque(item['produto_id'], -item['quantidade'])
-        self.notificacao.enviar_email(self.pedido['email_cliente'], "Seu pedido foi processado!")
+        self.notificacao.enviar_email(self.pedido['email_cliente'], "Seu pedido foi processado!")```
 
 ## Problemas Identificados
 
@@ -49,7 +49,7 @@ class ProcessadorDePedido:
     def processar_pedido(self):
         print("Processando pedido:", self.pedido)
         self.gerenciador_estoque.atualizar_estoque(self.pedido['itens'])
-        self.notificacao.enviar_notificacao_pedido(self.pedido['email_cliente'])
+        self.notificacao.enviar_notificacao_pedido(self.pedido['email_cliente'])````
 
 **Benefícios da Refatoração**
 Redução de Acoplamento: Cada classe lida com uma única responsabilidade (estoque ou notificação).
