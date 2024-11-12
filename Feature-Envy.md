@@ -21,17 +21,17 @@ public class informacaoContato{
     }
 }
 
-class Customer{
+class Cliente{
     //Atributos e recursos... 
    
-    constructor(customerName,streetName,city,state){
-        this.cusotmerName = customerName;
-        this.contactInformation = new ContactInformation(streetName,city,state);
+    public Cliente(String nomeCliente, String nomeRua, String cidade, String estado){
+        this.nomeCliente = nomeCliente;
+        this.informacaoContato = new informacaoContato(nomeRua, cidade, estado);
     }
 
-    getCustomerContactInformation(){
-        return `${this.contactInformation.streetName} ${this.contactInformation.city} 
-        ${this.contactInformation.state}`
+    public String getInformacaoContatoCliente(){
+        return `${this.informacaoContato.nomeRue} ${this.informacaoContato.cidade} 
+        ${this.informacaoContato.estado}`
     }
 }
 
