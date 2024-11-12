@@ -9,15 +9,15 @@ No exemplo seguinte, temos um codigo para recuperar dados de um cliente:
 
 ```java
 public class informacaoContato{
-    public String streetName;
-    public String city;
-    public String state;
+    public String nomeRua;
+    public String cidade;
+    public String estado;
 
 
-    constructor(streetName,city,state){
-        this.streetName = streetName;
-        this.city=city;
-        this.state=state;
+    public informacaoContato(String nomeRua, String cidade, String estado){
+        this.nomeRua = nomeRua;
+        this.cidade = cidade;
+        this.estado = estado;
     }
 }
 
