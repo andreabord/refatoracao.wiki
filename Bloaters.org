@@ -1,5 +1,5 @@
 
-[[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Primitive-Obsession][Primitive Obsession]]
+[[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Primitive-Obsession-%E2%80%90-Luiz-e-Messias][Primitive Obsession - Luiz e Messias]]
 
 [[https://github.com/andreabord/refatoracao/wiki/Bloaters:-Long-Parameter-List][Long Parameter List]]
 
