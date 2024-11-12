@@ -1,6 +1,6 @@
 Página dos code smells do tipo Couplers
 
-[Incomplete Library - Luiz e Messias](https://github.com/andreabord/refatoracao/wiki/Couplers:-Incomplete-Library-%E2%80%90-Luiz-e-Messias)
+[Incomplete Library - Luiz e Messias](https://github.com/andreabord/refatoracao/wiki/Couplers:-Incomplete-Library-Class-%E2%80%90-Luiz-e-Messias)
 
 [Incomplete Library - Iuri e Vitor](https://github.com/andreabord/refatoracao/wiki/Couplers:-Incomplete-Library-‐-Iuri-e-Vitor)
 
