@@ -277,7 +277,7 @@ console.log(productService.read("1"));
 
 productService.update("1", { price: 1400, stock: 8 });
 
-console.log(productService.isInStock("1")); // true
+console.log(productService.isInStock("1"));
 
 console.log(productService.findByPriceRange(1000, 1600));
 
