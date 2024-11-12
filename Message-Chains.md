@@ -8,12 +8,12 @@ Ocorre quando uma classe depende de métodos ou propriedades de uma série de ou
 Message Chains representam um alto nível de acoplamento entre classes, isso significa que a classe inicial está diretamente conectada às classes intermediárias, expondo detalhes internos, isso viola o princípio de encapsulamento e dificulta a manutenção, pois qualquer mudança em uma das classes intermediárias pode afetar outras partes do código.
 
 ## Exemplo message chains:
-Um objeto está chamando métodos de forma encadeada em outros objetos
-* customer é o objeto principal do qual estamos partindo.
+Um objeto está chamando métodos de forma encadeada em outros objetos customer é o objeto principal do qual estamos partindo.
 * getOrder() retorna um objeto Order.
 * getDelivery() retorna um objeto Delivery.
 * getAddress() retorna um objeto Address.
 * getCity() retorna o nome da cidade como String.
+
 Nesse caso para que customer possa acessar city, ele precisa saber que existem os métodos getOrder(), getDelivery(), getAddress(), e getCity(), o que cria uma forte dependência entre esses objetos.
 
 ```java
