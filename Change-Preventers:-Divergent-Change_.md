@@ -54,3 +54,8 @@ class ProcessadorDePedido:
         print("Processando pedido:", self.pedido)
         self.gerenciador_estoque.atualizar_estoque(self.pedido['itens'])
         self.notificacao.enviar_notificacao_pedido(self.pedido['email_cliente'])
+```
+## Refatoração 
+
+A refatoração foi feita para dividir a classe ProcessadorDePedido em GerenciadorDeEstoque e Notificacao, separando responsabilidades. Agora, ProcessadorDePedido só coordena o processo, o que facilita a manutenção e torna o código mais simples.
+
