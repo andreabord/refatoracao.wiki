@@ -26,7 +26,7 @@ class RelatorioCliente:
 ```
 
 # Como resolver? 
-Para resolver esse problema, o código pode ser refatorado usando **Extract Class**, extraindo as diferentes responsabilidades da classe `RelatorioCliente` e movendo-as para novas classes que se especializam em cada função. Assim, cada classe se torna mais coesa, e alterações podem ser feitas com menor risco de impactar outras funcionalidades.
+Para resolver esse problema, o código pode ser refatorado usando **Extract Class**, presente no livro Refactoring, de Martin Fowler, extraindo as diferentes responsabilidades da classe `RelatorioCliente` e movendo-as para novas classes que se especializam em cada função. Assim, cada classe se torna mais coesa, e alterações podem ser feitas com menor risco de impactar outras funcionalidades.
 
 # Refatoração do exemplo:
 
