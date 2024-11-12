@@ -5,3 +5,5 @@ Página dos code smells do tipo Couplers
 [Message Chains](https://github.com/andreabord/refatoracao/wiki/Message-Chains)
 
 [Inappropriate Intimacy](https://github.com/andreabord/refatoracao/wiki/Inappropriate-Intimacy)
+
+[Middle Man - Arthur e Marx](https://github.com/andreabord/refatoracao/wiki/Middle-Man-‐-Arthur-e-Marx)
