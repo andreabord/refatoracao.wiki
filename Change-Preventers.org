@@ -4,3 +4,4 @@ Página dos code smells do tipo change preventers
 
 [[https://github.com/andreabord/refatoracao/wiki/Change-Preventers:-Shotgun-Surgery][Shotgun Surgery - Iuri e Vitor]]
 
+[[https://github.com/andreabord/refatoracao/wiki/Change-Preventers:-Shotgun-Surgery_mateus][Shotgun Surgery - Mateus]]
