@@ -30,6 +30,8 @@ class ProcessadorDePedido:
 
 ## Refatoração
 
+ A refatoração utilizada para resolver o Divergent Change (mudanças divergentes) nesse código é chamada "Separação de Responsabilidades" ou "Extract Class" (Extração de Classe). 
+
 A refatoração separou a classe ProcessadorDePedido em GerenciadorDeEstoque e Notificacao, distribuindo responsabilidades para facilitar a manutenção.
 
 ## Código Refatorado
