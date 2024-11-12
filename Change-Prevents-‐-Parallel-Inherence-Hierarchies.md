@@ -12,10 +12,9 @@ Pode tornar o código mais difícil de ler, modificar e expandir, pois:
 * Eleva o risco de erros e inconsistências, já que alterações precisam ser sincronizadas manualmente entre hierarquias, aumentando a chance de os desenvolvedores esquecerem de modificar uma hierarquia ao adicionar ou atualizar algo na outra. 
 
 ## Exemplo: 
-Os blocos de código abaixo representam duas hierarquias de classes paralelas: _**Product**_ e _**Tax**_. Para cada subclasse de _Product_ (como _**Electronics**_ e _**Clothing**_), existe uma subclasse correspondente em _Tax_ (_**ElectronicsTax**_ e _**ClothingTax**_), criando uma uma hierarquia paralela onde, sempre que um novo tipo de _product_ é criado, se torna necessário criar uma classe correspondente de _tax_.
+Os blocos de código abaixo representam duas hierarquias de classes paralelas: _**Product**_ e _**Tax**_. Para cada subclasse de _Product_ (como _**Electronics**_ e _**Clothing**_), existe uma subclasse correspondente em _Tax_ (_**ElectronicsTax**_ e _**ClothingTax**_), criando uma uma hierarquia paralela onde, sempre que um novo tipo de _product_ é criado, se torna necessário criar uma classe correspondente de _tax_. Assim, se for necessário adicionar um novo tipo de _product_, como **_Furniture_**, é preciso criar uma classe correspondente, como _**FurnitureTax**_, mantendo a hierarquia paralela.
 
-
-* Hierarquia de Produtos:
+* Hierarquia de Products:
 
 ```typescript
 export abstract class Product {
@@ -46,7 +45,7 @@ class Clothing extends Product {
 ```
 
 ***
-* Hierarquia de Taxas:
+* Hierarquia de Tax:
 
 ```typescript
 export abstract class Tax {
@@ -71,41 +70,35 @@ class ClothingTax extends Tax {
 ```
 ## Refatoração
 
-Para solucionar este problema utilizou-se a estratégia de refatoração **Move Method** e **Move Field**, transferindo o cálculo da taxa diretamente para a classe produto e suas subclasses.
-Dessa forma, a classe base Produto define o método calcularTaxa com um valor padrão, que pode ser sobrescrito pelas subclasses para definir uma taxa específica para cada tipo de produto. Assim, cada tipo de Produto (Eletronico, Vestuario, etc.) tem seu próprio cálculo de taxa, sem precisar de uma hierarquia paralela de Taxa.
-
+Para solucionar este problema utilizou-se a estratégia de refatoração **Move Method** e **Move Field**, movendo o método _**calculateTax**_ para a classe **_Product_**, onde ele pode ser implementado de forma personalizada conforme necessário para cada tipo de produto. Com isso, foi possível remover a classe **_Tax_** e eliminar sua hieraquia.  
 
 ```typescript
-class Produto {
-  constructor(public preco: number) {}
-
-  // Método de taxa genérico (pode ser sobrescrito nas subclasses)
-  calcularTaxa(): number {
-    return this.preco * 0.1; // Taxa padrão de 10%
-  }
-
-  getPrecoFinal(): number {
-    return this.preco + this.calcularTaxa();
-  }
+export abstract class Product {
+    abstract getPrice(): number;
+    abstract calculateTax(): number;
 }
+```
 
-class Eletronico extends Produto {
-  constructor(preco: number) {
-    super(preco);
-  }
+```typescript
+class Electronics extends Product {
+    getPrice(): number {
+        return 1000;
+    }
 
-calcularTaxa(): number {
-   return this.preco * 0.2; // Taxa de 20% para eletrônicos
-  }
+    calculateTax(): number {
+        return this.getPrice() * 0.2; 
+    }
 }
+```
 
-class Vestuario extends Produto {
-  constructor(preco: number) {
-    super(preco);
-  }
+```typescript
+class Clothing extends Product {
+    getPrice(): number {
+        return 50;
+    }
 
-calcularTaxa(): number {
-  return this.preco * 0.05; // Taxa de 5% para vestuário
- }
+    calculateTax(): number {
+        return this.getPrice() * 0.1; 
+    }
 }
 ```
