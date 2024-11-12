@@ -17,7 +17,7 @@ pedido.itens.clear()
 print(pedido.itens)
 ```
 # Solução:
-Podemos resolver o problema utilizando o refatoramento Encapsulate Field(encapsular campo), iremos encapsular a coleção itens, tornando-a privada e acessível apenas por métodos controlados. Esses métodos permitem que apenas o código autorizado faça alterações, garantindo que qualquer manipulação da lista siga as regras de negócio.
+Podemos resolver o problema utilizando o refatoramento Encapsulate Field(encapsular campo). Iremos encapsular a coleção itens, tornando-a privada e acessível apenas por métodos controlados. Esses métodos permitem que apenas o código autorizado faça alterações, garantindo que qualquer manipulação da lista siga as regras de negócio.
 ```python
 class Pedido:
     def __init__(self):
