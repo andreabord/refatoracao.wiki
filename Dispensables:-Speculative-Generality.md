@@ -34,9 +34,7 @@ public class ProdutoDigital extends Produto {
     private long tamanhoArquivo; 
     private String formato; 
 
-    @Override public double calcularFrete() { 
-    // Lógica para calcular o frete de um produto digital (neste caso, seria zero) return 0.0; 
-    } 
+    //Restante do códig
 }
 
 ```
