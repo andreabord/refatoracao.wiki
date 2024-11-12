@@ -16,7 +16,7 @@ class ProcessadorDePedido:
             self.estoque.atualizar_estoque(item['produto_id'], -item['quantidade'])
         self.notificacao.enviar_email(self.pedido['email_cliente'], "Seu pedido foi processado!")```
 
-## Problemas Identificados
+##Problemas Identificados
 
 **Divergent Change**: A classe precisa ser alterada sempre que houver mudanças na lógica de estoque ou notificação.
 **Inchaço (Bloater)**: A classe está sobrecarregada com múltiplas responsabilidades.
@@ -24,7 +24,7 @@ class ProcessadorDePedido:
 Refatoração com Extração de Classes
 Aplicamos a refatoração Extrair Classe (Extract Class) para separar as responsabilidades e melhorar a coesão do código. Abaixo, o código refatorado:
 
-## Código Refatorado
+##Código Refatorado
 
 ```python
 
