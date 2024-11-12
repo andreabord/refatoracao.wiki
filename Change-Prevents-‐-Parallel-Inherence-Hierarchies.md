@@ -1,6 +1,6 @@
 ## O que é?
 
-O code smell **Parallel Inheritance Hierarchies**, em português Hierarquia de Heranças Paralela, é um problema de codificação que se manifesta quando, ao criar uma subclasse de uma hierarquia, também é necessário criar uma subclasse correspondente a outra hierarquia. resultando em  complexidade e duplicação de código, especialmente à medida que o sistema cresc
+O code smell **Parallel Inheritance Hierarchies**, em português Hierarquia de Heranças Paralela, é um problema de codificação que se manifesta quando, ao criar uma subclasse de uma hierarquia, também é necessário criar uma subclasse correspondente a outra hierarquia.
 
 
 ## Qual é o problema?
