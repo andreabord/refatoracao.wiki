@@ -55,5 +55,5 @@ pedido1.aplicar_desconto()
 pedido2.aplicar_desconto()
 ```
 
-A estratégia de refatoração é a extração para um classe auxiliar. movemos o código de desconto para uma classe separada chamada "Desconto", que será usada apenas quando necessária. 
+A estratégia de refatoração é a extração para uma classe auxiliar. movemos o código de desconto para uma classe separada chamada "Desconto", que será usada apenas quando necessária. 
 
