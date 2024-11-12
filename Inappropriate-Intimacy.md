@@ -40,6 +40,8 @@ class ProcessadorDePedido:
 **Acoplamento excessivo**: A classe ProcessadorDePedido depende muito da implementação interna de Estoque, o que torna o código difícil de manter.
 
 ## Refatoração
+
+A refatoração utilizada para resolver o Inappropriate Intimacy é "Encapsular Campo". O problema ocorre quando uma classe acessa diretamente os detalhes internos de outra, violando o encapsulamento.
 Para resolver esse problema, movemos a responsabilidade de atualização do estoque para a classe Estoque, criando um método público para manipulação do estoque de forma adequada, sem acessar diretamente os dados internos.
 
 ## Código Refatorado
