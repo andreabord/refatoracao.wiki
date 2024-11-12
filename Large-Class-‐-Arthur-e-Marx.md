@@ -77,4 +77,4 @@ class DatabaseService:
 
 ## Explicação
 
-Nesse caso usamos o método _**Extract Class**_, separando as diversas responsabilidades da nossa classe principal, em diversas classes menores, como por exemplo, separamos a funcionalidade de adicionar transação da classe inicial do usuário em um classe específica para transações, depois de toda a refatoração, nossa classe inicial está servindo para guardas os valores do usuário, e as outras classes, cada uma tem uma responsabilidade separada, usando também os dados do usuário
+Nesse caso usamos o método _**Extract Class**_,https://refactoring.guru/extract-class separando as diversas responsabilidades da nossa classe principal, em diversas classes menores, como por exemplo, separamos a funcionalidade de adicionar transação da classe inicial do usuário em um classe específica para transações, depois de toda a refatoração, nossa classe inicial está servindo para guardas os valores do usuário, e as outras classes, cada uma tem uma responsabilidade separada, usando também os dados do usuário
