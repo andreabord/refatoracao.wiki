@@ -225,7 +225,9 @@ export class EntityDefaultService<T extends DefaultEntity> {
 ```
 * As classes **CustomerService** e **ProductService** estendem a classe **EntityDefaultService** e herdam os métodos **CRUD** que ela implementa, permitindo que concentrem suas responsabilidades na implementação de funcionalidades específicas do seu contexto em questão. 
 
-Essa abordagem, além de tornar o código mais limpo e mais fácil de entender ao diminuir sua complexidade, também o torna mais fácil de manter, menos custoso, e diminui o risco de falhas. Por exemplo, se houver alguma alteração na lógica de manipulação dos itens, isso pode ser feito diretamente na entidade **EntityDefaultService** e todas as classes que a estendem herdarão essas mudanças automaticamente.
+Essa abordagem, além de tornar o código mais limpo e mais fácil de entender ao diminuir sua complexidade, também o torna mais fácil de manter, menos custoso, e diminui o risco de falhas. 
+
+Por exemplo, se houver alguma alteração na lógica de manipulação dos itens, isso pode ser feito diretamente na entidade **EntityDefaultService** e todas as classes que a estendem herdarão essas mudanças automaticamente.
 
 ```typescript
 import { Customer } from "../entities/customer.entity";
