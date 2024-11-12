@@ -18,7 +18,7 @@ class Caixa:
 
 ```
 # Solução
-Podemos resolver usando o refatoramento Introduce Foreign Method(Introduzir Método Estrangeiro). Essa abordagem consiste em criar um método auxiliar na própria aplicação para implementar a funcionalidade que falta, sem modificar o código da biblioteca original.
+Podemos resolver usando o refatoramento Introduce Foreign Method(Introduzir Método Estrangeiro). Essa abordagem consiste em criar um método auxiliar na própria aplicação para implementar a funcionalidade que falta, sem modificar o código original.
 ```python
 def saldo_positivo(caixa):
     return caixa.saldo > 0
