@@ -53,5 +53,5 @@ def aplicar_imposto(valor):
 
 * Explicação da Solução Refatorada - Extract Method
 
-Essa técnica e usada para identificar partes do código em que tarefas específicas e transformá-las em funções com nomes descritivos. Isso faz com que a pessoa que lê o código tenha um melhor entendimento, sem a necessidade de comentários e explicações sobre o que cada parte faz.
+Essa estratégia é usada para melhorar a legibilidade e manutenção do código. Nesse exemplo, ela faz com que a pessoa que lê o código tenha um melhor entendimento, sem a necessidade de comentários e explicações sobre o que cada parte faz.
 
