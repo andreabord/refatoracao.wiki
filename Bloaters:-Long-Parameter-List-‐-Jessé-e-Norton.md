@@ -88,7 +88,7 @@ public class Main {
 
 ## Solução
 
-Assim, para refatoração usamos os métodos "**Preserve Whole Object**", [https://refactoring.guru/preserve-whole-object](https://refactoring.guru/preserve-whole-object), em que preservamos o objeto "Funcionario" inteiro, em vez de passar o salario separado, por exemplo, e "**Introduce Parameter Object**",[https://refactoring.guru/introduce-parameter-object](https://refactoring.guru/introduce-parameter-object), em que podemos reutilizar a data já definida em um objeto, por exemplo, para ser usada em métodos de outros objetos que irão utilizar estes mesmos parâmetros.
+Assim, para refatoração usamos os métodos [Preserve Whole Object](https://refactoring.guru/preserve-whole-object) em que preservamos o objeto "Funcionario" inteiro, em vez de passar o salario separado, por exemplo, e [Introduce Parameter Object](https://refactoring.guru/introduce-parameter-object) em que podemos reutilizar a data já definida em um objeto, por exemplo, para ser usada em métodos de outros objetos que irão utilizar estes mesmos parâmetros.
 
 ```java
 public class Data{
