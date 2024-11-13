@@ -24,7 +24,7 @@ public class Account {
     }
 
     public void transfer(Account from, Account to, int creditAmount) throws Exception {
-        if (from.amount <= 500) {
+        if (this.amount <= 500) {
             throw new Exception("Minimum balance should be over 500");
         }
         to.amount = to.amount + creditAmount;
