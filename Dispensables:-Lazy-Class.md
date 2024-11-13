@@ -103,7 +103,7 @@ public class ItemABC extends Item {
 
 ## Solução
 
-Após refatoração, em que usamos o método "Collapse Hierarchy" para passar os atributos "nome", "preco" e "quantidade" e os métodos para retornar estes atributos da classe "Item" para a classe "ItemABC" juntando a superclasse com a subclasse na classe "ItemABC".
+Após refatoração, em que usamos o método [Collapse Hierarchy](https://refactoring.guru/collapse-hierarchy) para passar os atributos "nome", "preco" e "quantidade" e os métodos para retornar estes atributos da classe "Item" para a classe "ItemABC" juntando a superclasse com a subclasse na classe "ItemABC".
 **Observação**: esta estatégia é valida porque há apenas uma subclasse da classe "Item", o que torna a classe "Item", neste caso, irrelevante, e que não aconteceria caso no futuro, por exemplo, houver outras subclasses da classe "Item".
 
 ```java
