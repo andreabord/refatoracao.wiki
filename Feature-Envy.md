@@ -40,6 +40,8 @@ Nesse caso, a classe cliente que utiliza os métodos de informacaoContato, além
 ## Solução
 Para lidar com esse tipo de code smell podemos mover o os atributos utilizado na classe cliente em um método dentro da classe informacaoContato
 [ Move Method](https://refactoring.guru/move-method)
+
+Código Refatorado
 ```java
 public class informacaoContato{
     public String nomeRua;
