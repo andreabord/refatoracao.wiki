@@ -70,7 +70,7 @@ class ClothingTax extends Tax {
 ```
 ## Refatoração
 
-Para solucionar este problema utilizou-se a estratégia de refatoração **Move Method** e **Move Field**, movendo o método _**calculateTax**_ para a classe **_Product_**, onde ele pode ser implementado de forma personalizada conforme necessário para cada tipo de produto. Com isso, foi possível remover a classe **_Tax_** e eliminar sua hieraquia.  
+Para solucionar este problema utilizou-se a estratégia de refatoração [Move Method](https://refactoring.guru/move-method) e [Move Field](https://refactoring.guru/move-field), movendo o método _**calculateTax**_ para a classe **_Product_**, onde ele pode ser implementado de forma personalizada conforme necessário para cada tipo de produto. Com isso, foi possível remover a classe **_Tax_** e eliminar sua hieraquia.  
 
 ```typescript
 export abstract class Product {
