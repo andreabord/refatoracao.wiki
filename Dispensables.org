@@ -12,3 +12,5 @@ Página dos codes smells do tipo Dispensable
 
 [[https://github.com/andreabord/refatoracao/wiki/Dispensables:-Duplicate-Code][Duplicate Code - Maiara e Natalia]]
 
+[[https://github.com/andreabord/refatoracao/wiki/Dispensables:-Data-Class-%E2%80%90-Luiz-e-Messias][Data Class - Luiz e Messias]]
+
