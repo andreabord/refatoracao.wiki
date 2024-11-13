@@ -89,7 +89,7 @@ public class App {
 
 ## Solução
 
-Para refatoração, usamos os métodos "Move Method" e "Move Field" para mover o método e os atributos para a classe ao qual pertencem, permitindo assim uma maior coesão e um baixo acoplamento.
+Para refatoração, usamos os métodos [Move Method](https://refactoring.guru/move-method) e [Move Field](https://refactoring.guru/move-field) para mover o método e os atributos para a classe ao qual pertencem, permitindo assim uma maior coesão e um baixo acoplamento.
 
 ```java
 public class ListaLigada<T> {
