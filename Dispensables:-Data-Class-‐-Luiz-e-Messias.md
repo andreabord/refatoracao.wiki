@@ -1,5 +1,3 @@
-# Dispensables: Data Class
-
 # O que é?  
 Data Class é um code smell que ocorre quando uma classe existe apenas para armazenar dados, sem comportamento associado. Ela geralmente contém apenas atributos públicos e é manipulada por outras classes ou funções que acessam diretamente esses dados. Esse modelo compromete o encapsulamento e não utiliza plenamente os princípios de design orientado a objetos.
 
