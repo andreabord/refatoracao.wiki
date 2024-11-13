@@ -60,7 +60,7 @@ public class Funcionario {
 
 ## Solução
 
-Após a refatoração, separamos o comportamento divergente da classe usando o método **"Extract Class"**, [https://refactoring.guru/extract-class](https://refactoring.guru/extract-class), assim criamos uma interface chamada "Relatorio" para ser o modelo para as duas classes que criamos para imprimir os relatórios, a classe "RelatorioSalario" e "RelatorioFerias".
+Após a refatoração, separamos o comportamento divergente da classe usando o método [Extract Class](https://refactoring.guru/extract-class) assim criamos uma interface chamada "Relatorio" para ser o modelo para as duas classes que criamos para imprimir os relatórios, a classe "RelatorioSalario" e "RelatorioFerias".
 
 ```java
 public class Funcionario {
