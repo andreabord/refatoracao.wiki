@@ -51,7 +51,7 @@ public class App {
 
 ## Solução
 
-Após a refatoração, foi usado o método **"Extract class"**, [https://refactoring.guru/extract-class](https://refactoring.guru/extract-class), para extrair os campos temporarios e códigos relacionados para uma classe separada específica para esta função chamada "CalculaTotalComDesconto".
+Após a refatoração, foi usado o método [Extract Class](https://refactoring.guru/extract-class) para extrair os campos temporarios e códigos relacionados para uma classe separada específica para esta função chamada "CalculaTotalComDesconto".
 
 ```java
 public class CalculaTotalComDesconto {
