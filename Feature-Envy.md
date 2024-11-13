@@ -39,7 +39,7 @@ Nesse caso, a classe cliente que utiliza os métodos de informacaoContato, além
 
 ## Solução
 Para lidar com esse tipo de code smell podemos mover o os atributos utilizado na classe cliente em um método dentro da classe informacaoContato
-
+[ Move Method](https://refactoring.guru/move-method)
 ```java
 public class informacaoContato{
     public String nomeRua;
@@ -72,6 +72,10 @@ class Cliente{
 }
 
 ```
+Outras soluções
+Quando apenas uma parte do codigo acessa os atributos de outra classe, ou caso um método chame funções de muitas classes, analise qual classe contém a maior parte dos dados chamados pelo metodo e mova apenas essa parte em questão com [Extract Method](https://refactoring.guru/extract-method)
+
+
 ### Referências Bibliográficas; 
 
 GURU, Refactoring. Code Smells: refactoring. refactoring. 2024. Disponível em: https://refactoring.guru/pt-br/refactoring/smells. Acesso em: 12 nov. 2024.
