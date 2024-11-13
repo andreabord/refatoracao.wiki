@@ -50,19 +50,6 @@ class RelatorioCliente:
         return self.formatador.formatar(dados)
 ```
 
-# Uso:
-```python
-repositorio = RepositorioCliente()
-formatador = FormatadorRelatorio()
-relatorio = RelatorioCliente(repositorio, formatador)
-
-print(relatorio.gerar_relatorio(cliente_id=1))
-# Saída:
-# Nome: Carlos
-# Idade: 35
-# Email: carlos@example.com
-```
-
 Com essa refatoração, a responsabilidade pela obtenção de dados e pela formatação foi distribuída para classes dedicadas, mantendo `RelatorioCliente` focada em coordenar o processo. Isso torna o código mais modular e facilita futuras alterações sem impacto em outras responsabilidades.
 
 # Referências: 
