@@ -41,7 +41,7 @@ public class ProdutoDigital extends Produto {
     private long tamanhoArquivo; 
     private String formato; 
 
-    //Restante do códig
+    //Restante do código
 }
 
 ```
