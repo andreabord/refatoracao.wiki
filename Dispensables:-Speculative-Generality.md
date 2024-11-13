@@ -45,6 +45,7 @@ public class ProdutoDigital extends Produto {
 }
 
 ```
+Código refatorado com **"Collapse Hieraychy"**
 
 ```java
 public abstract class Produto { 
