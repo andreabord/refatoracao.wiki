@@ -16,7 +16,7 @@ def verificar_desconto(categoria_produto, valor):
         return valor * 0.05
 ```
 
-**Refatoração** usando polimorfismo: 
+**Refatoração** usando **Replace Conditional with Polymorphism**: 
 
 ```python
 class Produto:
