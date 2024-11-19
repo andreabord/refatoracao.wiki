@@ -22,4 +22,4 @@ record filtrarProdutoParametros(
     int = incluirForaDeEstoque
 )
 ```
-Essa solução faz com que não seja necessário alterar os parâmetros diretamente nos métodos, que podem compartilhar dos mesmos parâmetros, além de deixar o código mais compreensível e sucinto.
+Essa solução, chamada na literatura de *Introduce*, faz com que não seja necessário alterar os parâmetros diretamente nos métodos, que podem compartilhar dos mesmos parâmetros, além de deixar o código mais compreensível e sucinto.
