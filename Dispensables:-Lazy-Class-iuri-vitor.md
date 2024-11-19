@@ -23,7 +23,7 @@ class Livro:
         print(f"Autor: {self.autor.nome} ({self.autor.nacionalidade})")
 ```
 
-Nesse caso, a classe Autor não precisaria existir. Podemos corrigir colocando os atributos do Autor diretamente no livro, sem afetar a funcionalidade do código:
+Nesse caso, a classe Autor não precisaria existir. Podemos corrigir colocando os atributos do Autor diretamente no livro, sem afetar a funcionalidade do código, utilizando a refatoração **Inline Class**:
 ```python
 class Livro:
     def __init__(self, titulo, ano_publicacao, nome_autor, nacionalidade_autor):
