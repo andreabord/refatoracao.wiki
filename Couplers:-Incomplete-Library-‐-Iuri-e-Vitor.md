@@ -12,7 +12,7 @@ class Biblioteca:
     def adicionar_livro(self, livro):
         self.livros.append(livro)
 ```
-Neste exemplo, a biblioteca “Biblioteca” é incompleta, pois só possui o método “adicionar”. O problema pode ser resolvido completando as funcionalidades que a biblioteca deveria ter:
+Neste exemplo, a biblioteca “Biblioteca” é incompleta, pois só possui o método “adicionar”. O problema pode ser resolvido completando as funcionalidades que a biblioteca deveria ter, utilizando a refatoração **Complete the Library**:
 ```python
 class Biblioteca:
     def __init__(self):
