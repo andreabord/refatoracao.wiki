@@ -32,7 +32,7 @@ class ClienteEstudante:
 ```
 
 
-Nesse caso, para mudar a maneira que o desconto é calculado, seria necessário alterar todas as classes em que o desconto ocorre. Para resolver o problema, podemos centralizar a lógica do desconto:
+Nesse caso, para mudar a maneira que o desconto é calculado, seria necessário alterar todas as classes em que o desconto ocorre. Para resolver o problema, podemos centralizar a lógica do desconto através do modelo de refatoração **Extract Method**:
 ```python
 class Cliente:
     def __init__(self, nome, percentual_desconto):
